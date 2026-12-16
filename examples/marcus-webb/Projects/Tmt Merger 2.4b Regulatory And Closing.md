@@ -2,6 +2,11 @@
 
 # TMT merger regulatory and closing — Corrigan / Aldervane
 
+- Company: Marbury Cross
+- Role: Vice President, Technology M&A
+- Project: Corrigan–Aldervane merger
+- Dates: Nov 2018 – Jun 2019
+
 Companion to `Tmt Merger 2.4b.md`, which has the deal summary, timeline and retention work. This file covers the stretch from signing to close: the second request and the economic work behind it, the outside date, the buyer's financing, funds flow, and the working-capital peg.
 
 ## The terms that framed it

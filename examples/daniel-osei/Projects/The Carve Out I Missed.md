@@ -2,6 +2,11 @@
 
 # The carve-out I missed
 
+- Company: Bramhall Sayre LLP
+- Role: Associate, Technology Transactions & M&A
+- Project: The carve-out I missed
+- Dates: Oct 2021 – Jun 2023
+
 Bramhall Sayre LLP, for a B2B data-analytics software client (revenue in the $50M–$100M band). I negotiated the agreement in October–November 2021, found my mistake in February 2023, and the fix was signed in June 2023. On my resume it's one line under failures. Neither the client nor its customer is named.
 
 ## The agreement

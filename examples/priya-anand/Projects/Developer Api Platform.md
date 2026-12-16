@@ -2,6 +2,11 @@
 
 # Developer API platform — from internal API to public platform
 
+- Company: Cassline
+- Role: Principal Product Manager, Developer Platform
+- Project: Developer API platform
+- Dates: Mar 2021 – present
+
 Cassline, March 2021 to now. I inherited a well-liked internal payments API and turned it into the company's public developer platform. The resume has the headline numbers. This file has the strategy doc and who argued with it, the build-vs-buy call and its honest ledger, the pricing model and its defense, the walk-back I own, the versioning policy I lost an argument about, and what is still unsolved. The v1 retirement is its own file: `Projects/Api Sunset Legacy V1.md`.
 
 ## Starting point (March 2021)

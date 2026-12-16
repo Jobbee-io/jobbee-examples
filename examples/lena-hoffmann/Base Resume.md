@@ -27,6 +27,9 @@ Field-service software (scheduling, dispatch, invoicing) for trade contractors, 
 - Cut cost per assistant conversation from $0.30 to $0.11 and p95 time to first token from 3.1s to 1.2s (Sep 2025 – Feb 2026) by sending less context, caching, moving offline jobs to batch, and routing between 2 model sizes. Monthly LLM API spend $41K → $16K at higher volume; wrong-answer rate +0.3 points, inside an agreed budget. Full notes: `Projects/Inference Cost And Latency.md`.
 - Reply drafts (Jan 2025). Reused the retrieval layer to draft replies for human support specialists. I owned retrieval; another engineer owned the drafting and the UI. Specialists used a draft in 46% of conversations; median handle time 14.2 → 12.6 minutes.
 - Mentored a backend engineer through the same internal transfer in 2025. Interviewed about 35 ML engineer candidates and wrote the team's evaluation-design interview question.
+- Backend to ML transfer (Mar 2023 – Oct 2024). The internal move from Senior Software Engineer on the Search & Help Platform team to Machine Learning Engineer, re-leveled in October 2024. Full notes: `Projects/Backend To Ml Transfer.md`.
+- Fine-tuning experiment (Jun – Aug 2025). A fine-tuned open-weights model that lost to retrieval plus prompting on our evals; stopped in week 11. Full notes: `Projects/Fine Tune That Lost.md`.
+- Inference cost and latency (Sep 2025 – Feb 2026). The cost and latency work above. Full notes: `Projects/Inference Cost And Latency.md`.
 - Era tech: Python, OpenSearch (BM25 and k-NN), hosted LLM APIs, an open-weights embedding model and reranker, PyTorch, vLLM, Postgres, Kubernetes.
 
 ### Gablewright Software — Senior Software Engineer (Feb 2022 – Aug 2023); Software Engineer (Mar 2020 – Jan 2022), Search & Help Platform
@@ -80,6 +83,6 @@ Freight-quoting startup in Boston, about 60 people. Go, Postgres, RabbitMQ.
 
 - The 44% deflection number I put on a dashboard in July 2024. A VP quoted it at an all-hands; the honest number was 33%, and I sent the correction to the same audience. `Projects/Support Answer Retrieval.md`
 - I copied 37 golden-set questions into the prompt as examples, which inflated our scores for 4 months until my own overlap check found them. `Projects/Evaluation Harness.md`
-- A fine-tuned open-weights model that I proposed, partly because I wanted fine-tuning on my resume. It lost on our evals and I stopped it after 11 weeks. It isn't in my Experience section; this line is its only place on the resume. Full notes: `Projects/Fine Tune That Lost.md`
+- A fine-tuned open-weights model that I proposed, partly because I wanted fine-tuning on my resume. It lost on our evals and I stopped it after 11 weeks. It's one line in my Experience section and not on the one-page resume at all. Full notes: `Projects/Fine Tune That Lost.md`
 - A semantic cache that, for 2 days at 5% of traffic, answered "how do I deactivate a technician" with the steps to delete one. `Projects/Inference Cost And Latency.md`
 - I moved teams without making my backfill a condition, and stayed on my old team's pager for 2 months. `Projects/Backend To Ml Transfer.md`

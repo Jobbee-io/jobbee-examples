@@ -2,6 +2,11 @@
 
 # Experimentation platform migration: from ad-hoc A/B to a platform
 
+- Company: Brightlane Commerce
+- Role: Senior Data Scientist, Experimentation
+- Project: Experimentation platform migration
+- Dates: Aug 2022 – Dec 2024
+
 Brightlane Commerce, August 2022 to December 2024, with the follow-up audit in January 2025. I was hired as the first experimentation-focused data scientist. The company had about 30 product teams and ran A/B tests the way most companies do before they have a platform: heroically, inconsistently, and around a shrine to one famous early win. On my resume this is two bullets: building the practice, and the guardrail-metric system. This file holds the audit, the options and why I rejected most of them, how the pieces work, the timeline, who pushed back, what broke, each number's definition, and what is still unsolved.
 
 ## The starting audit

@@ -2,6 +2,11 @@
 
 # Grocery cost programme: the store labour workstream
 
+- Company: Corriemoor Partners
+- Role: Consultant
+- Project: Cost programme for a UK grocery retailer
+- Dates: Mar 2022 – Feb 2023
+
 Corriemoor Partners, for a UK grocery retailer. March 2022 – February 2023, as a Consultant. On my resume this is one bullet with 4 numbers: £31m identified, £28m approved, £23m implemented, £21m realised. This overview covers the programme, my part in it, the timeline, the decisions and who disagreed. Companion files: `Grocery Cost Transformation Store Labour Model.md` (how the model works, the pilot it failed, and the rebuild), `Grocery Cost Transformation Savings Tracker.md` (how each stage was counted, lever by lever).
 
 ## What it was, and why

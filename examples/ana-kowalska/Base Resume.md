@@ -39,6 +39,7 @@ Courier app, Senior (Jan 2025 – present):
 Customer app, Senior (Apr 2023 – Dec 2024):
 - Led the crash and ANR recovery: user-perceived ANR rate 0.58% → 0.19% (the threshold is 0.47%), crash-free users 98.4% → 99.6%, and no device models left above Play's per-device threshold. Full notes: `Projects/Crash And Anr Recovery.md`.
 - Was the release captain on version 8.12 (March 2024), which logged out about 140,000 users. Shipped the hotfix in 31 hours, then rebuilt the release process and the review-prompt timing. Public rating 4.5 → 4.1 → 4.5 in 14 weeks, and 4.6 since September 2024. Full notes: `Projects/Store Rating Recovery.md`.
+- Store rating recovery after release 8.12 (Mar – Jun 2024). The 28-day average of new ratings went from 3.1 to 4.6, with the fix and the review-prompt change kept apart. Full notes: `Projects/Store Rating Recovery.md`.
 - Cut cold start: p50 2.7s → 1.3s, p90 6.2s → 2.9s, Play "slow cold start" sessions 11.6% → 2.4%. Full notes: `Projects/Cold Start Cut.md`.
 - Finished the Compose migration (91 of 104 screens by June 2024) and set up 340 screenshot tests.
 - Wrote the staged-rollout gates used for both apps since April 2024: 93 releases, 7 halted at 1% or 5%, none past 5% with a blocking bug.

@@ -2,6 +2,11 @@
 
 # Sandvane Telematics: the deal I lost on technical fit
 
+- Company: Cairnwatch
+- Role: Senior Solutions Engineer, Enterprise West
+- Project: Sandvane Telematics
+- Dates: Jun 2024 – Sep 2024
+
 Cairnwatch, Enterprise West. Discovery in June 2024, POC from July 15 to August 16, lost in September 2024. This deal isn't a bullet on my resume. It's one line in my failures list, and it's the loss I'm asked about most once an interviewer sees that list. It changed how I qualify every deal.
 
 ## What it was

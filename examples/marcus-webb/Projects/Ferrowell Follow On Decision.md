@@ -2,6 +2,11 @@
 
 # Ferrowell follow-on decision — the partial pass I'd make again
 
+- Company: Ferrowell Capital
+- Role: Associate, Technology Growth Investments
+- Project: Ferrowell follow-on decision
+- Dates: 2015
+
 Ferrowell Capital, 2015, about four weeks of work. On the resume this is half of one bullet: "modeled and defended two follow-on decisions; one worked, one I got wrong for the right reasons." This is the one I got wrong. I don't name the company: it was private fund business.
 
 ## The position

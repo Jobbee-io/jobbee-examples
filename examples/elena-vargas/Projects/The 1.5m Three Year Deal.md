@@ -2,6 +2,12 @@
 
 # The $1.5M three-year deal — Harvestlane Foods, soup to nuts
 
+- Company: Fennec Systems
+- Role: Enterprise AE
+- Role: Principal AE
+- Project: Harvestlane Foods
+- Dates: Dec 2021 – Jan 2023
+
 Fennec Systems, December 2021 to January 2023, renewed in January 2026. $1.5M TCV ($500K average ACV × 3 years), a 14-month cycle, a nine-person buying committee. It has all three hard things in one account: a committee that wanted to say no, a price I refused to cut, and a pilot I proposed when the deal was about to die. This file has the committee map, the cycle month by month, the options I had at the no-vote, the pilot design and its numbers, the procurement trades, and what I got wrong.
 
 ## The account

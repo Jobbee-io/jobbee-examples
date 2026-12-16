@@ -2,6 +2,11 @@
 
 # Medical plan change: the pushback, and what I changed
 
+- Company: Orrinvale Health
+- Role: Total Rewards Partner
+- Project: 2026 medical plan change
+- Dates: May 2025 – Nov 2025
+
 Orrinvale Health, May to November 2025, for the 2026 plan year. Benefits joined my scope in April 2024, and this was my first large benefits change. On my resume it's one bullet. It's the project I learned the most from, because I got the first version wrong. All figures are plan-level aggregates. I never saw an individual's claims: the broker gave us de-identified reports, with any group under 10 people suppressed.
 
 ## The full story

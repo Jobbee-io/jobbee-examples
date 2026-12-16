@@ -2,6 +2,12 @@
 
 # Trial-length experiment: 7, 14 or 30 days
 
+- Company: Slatebird
+- Role: Growth Marketing Manager
+- Role: Senior Growth Marketing Manager
+- Project: Trial-length test
+- Dates: Jan 2024 – Dec 2024
+
 Slatebird, January – December 2024. On my resume this is one bullet: a 3-arm test where no arm won, and a follow-up that did. This file holds both tests: the two hypotheses that couldn't both be true, the designs I turned down, how the test was sized and checked, the result, the segment I didn't trust until I'd tested it on its own, the timeline, who wanted what, and what's still open.
 
 ## Why

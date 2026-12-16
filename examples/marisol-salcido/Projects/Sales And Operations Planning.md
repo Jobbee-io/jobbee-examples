@@ -2,6 +2,11 @@
 
 # Setting up sales and operations planning
 
+- Company: Verdillo Power Systems
+- Role: Senior Strategic Sourcing Lead, Power Electronics
+- Project: S&OP
+- Dates: Apr 2023 – Jun 2024
+
 Verdillo Power Systems, energy storage business unit, April 2023 – June 2024. I designed the process and ran it for 14 monthly cycles, alongside my sourcing job, then handed it to the planning manager. On my resume it's one bullet. This file holds why it existed, who owned what, how a cycle worked, the numbers with their definitions and the parts I don't claim, and the 4 months it took to stop being a data review.
 
 ## The full story

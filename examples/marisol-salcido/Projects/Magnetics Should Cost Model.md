@@ -2,6 +2,11 @@
 
 # The magnetics should-cost model
 
+- Company: Verdillo Power Systems
+- Role: Senior Strategic Sourcing Lead, Power Electronics
+- Project: Magnetics should-cost and renegotiation
+- Dates: Jun 2023 – Oct 2023
+
 Verdillo Power Systems, June – October 2023, one of my first projects as Senior Strategic Sourcing Lead. On my resume it's one bullet with 2 results, $648K and $2.05M a year. This file holds the model, the 3 negotiation sessions, what each number is measured against, and the pricing error the supplier caught in my model.
 
 ## The full story

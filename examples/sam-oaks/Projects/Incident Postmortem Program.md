@@ -2,6 +2,11 @@
 
 # Incident postmortem program
 
+- Company: Fernbrook Systems
+- Role: Staff Engineer / Team Lead, Platform & Developer Experience
+- Project: Incident postmortem program
+- Dates: May 2022 – Sep 2023
+
 Fernbrook Systems, Platform & Developer Experience. Built May 2022 to September 2023; I've owned it since. I built the blameless postmortem practice: from almost no postmortems to a doc for about 90% of Sev-1 and Sev-2 incidents, with 94% of action items completed. It started with an incident, survived resistance from the most respected engineer in the building, and the version that stuck is much smaller than the one I first proposed.
 
 ## The full story

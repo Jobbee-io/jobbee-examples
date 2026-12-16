@@ -2,6 +2,10 @@
 
 # Bug bounty: an IDOR in a lease-documents API
 
+- Company: Personal project
+- Project: Bug bounty
+- Dates: Mar 2025 – Jul 2025
+
 Keyvane, a property-management software company with a public bug bounty program. March 2025, on my own time. On my resume it's one line under "Outside work": the largest of my 7 valid reports to 5 programs since 2023. This file holds how I found it, the disclosure, the program rule I broke, and the sibling bug I missed.
 
 ## The program

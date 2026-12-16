@@ -2,6 +2,12 @@
 
 # Incremental Compose migration
 
+- Company: Migiem
+- Role: Android Engineer
+- Role: Senior Android Engineer
+- Project: incremental Compose migration
+- Dates: Mar 2022 – Jun 2024
+
 Migiem, customer app, March 2022 to June 2024: 27 months, the longest piece of work I've driven. I proposed it as an Android Engineer and finished it as a Senior. On my resume it's two bullets: the proposal with the first 24 design-system components, and the finish with 91 of 104 screens and 340 screenshot tests.
 
 ## Where we started

@@ -2,6 +2,11 @@
 
 # Store rating recovery after release 8.12
 
+- Company: Migiem
+- Role: Senior Android Engineer
+- Project: Store rating recovery after release 8.12
+- Dates: Mar 2024 – Jun 2024
+
 Migiem, customer app, March to June 2024. I was the release captain for version 8.12, the worst release we've had, and I led the recovery afterwards. One bullet on my resume.
 
 ## The full story

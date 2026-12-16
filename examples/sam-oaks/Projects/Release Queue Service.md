@@ -2,6 +2,11 @@
 
 # Release queue service
 
+- Company: Fernbrook Systems
+- Role: Staff Engineer / Team Lead, Platform & Developer Experience
+- Project: Release queue service
+- Dates: Mar 2025 – Apr 2025
+
 Fernbrook Systems, release tooling. March to April 2025: about 7 weeks at roughly 2 days a week, while I was leading 12 engineers. On my resume it's half a line ("wrote the release-tooling queue service (Go) that now handles ~2,400 deploys/week"). It's here because Staff loops ask what I've built with my own hands lately, and this is the answer.
 
 ## The full story

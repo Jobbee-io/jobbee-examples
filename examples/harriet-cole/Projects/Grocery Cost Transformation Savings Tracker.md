@@ -2,6 +2,11 @@
 
 # Grocery cost programme: the savings tracker
 
+- Company: Corriemoor Partners
+- Role: Consultant
+- Project: Cost programme for a UK grocery retailer
+- Dates: Jun 2022 – Feb 2023
+
 Companion to `Grocery Cost Transformation.md`, the overview of this engagement. This file covers how the store labour savings were counted: the definitions, the baseline, the weekly tracker, the switch from scheduled to paid hours, and the walk from £31m identified to £21m realised, lever by lever.
 
 ## Why it needed its own rules

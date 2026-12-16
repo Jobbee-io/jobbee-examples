@@ -2,6 +2,11 @@
 
 # Acquisition due diligence: 4 findings that changed the deal
 
+- Company: Bramhall Sayre LLP
+- Role: Associate, Technology Transactions & M&A
+- Project: Buy-side acquisition of a private developer-security software company
+- Dates: Feb 2025 – Jul 2025
+
 Bramhall Sayre LLP, buy side. A public software company buying a private developer-security software company (300–500 employees, ARR in the $60M–$90M band). Deal value in the $500M–$1B band. Diligence ran 7 weeks from February 2025, signing was in April, closing in July. I was a 5th-year associate and ran the commercial and IP diligence workstream. On my resume it's one bullet. Neither company is named, and negotiated amounts appear only as bands or percentages.
 
 ## The assignment, and my part

@@ -2,6 +2,11 @@
 
 # Annual billing as the default
 
+- Company: Slatebird
+- Role: Senior Growth Marketing Manager
+- Project: Pricing page
+- Dates: May 2025 – Jul 2025
+
 Slatebird, May – July 2025. On my resume this is one bullet under Slatebird. It was a single test on the pricing page, 8 weeks of enrollment, and it's the closest I've come to pricing work. I could change how prices are presented, not the prices: pricing belongs to product marketing and finance.
 
 ## Why

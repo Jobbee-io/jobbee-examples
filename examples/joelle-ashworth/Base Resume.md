@@ -38,6 +38,10 @@ Philadelphia. Academic medical center, about 700 beds, the flagship of a 3-hospi
 - Pharmacist on the root cause analysis after a weight-based infusion event (2022), then owner of the pharmacy changes: a dosing-weight check on every weight-based high-alert infusion. 236 weight differences caught in 42 months. Full notes: `Projects/Dosing Weight Safety Change.md`.
 - 72 drug-information teaching sessions for physicians and nurses since September 2022. Full notes: `Projects/Drug Information Teaching.md`.
 - About 2,600 documented clinical interventions a year (dose adjustments, kidney-function dosing, interactions, anticoagulation management), from the pharmacy intervention log.
+- Factor Xa reversal formulary review: the 2023 review for the system P&T committee, and the re-review in 2024. Full notes: `Projects/Factor Xa Reversal Formulary Review.md`.
+- Heart failure discharge study: the pharmacist discharge checklist and the before/after study of it, published in 2024. Full notes: `Projects/Heart Failure Discharge Study.md`.
+- Dosing weight safety change: the pharmacy changes after the 2022 infusion event, live since March 2023. Full notes: `Projects/Dosing Weight Safety Change.md`.
+- Drug-information teaching: monthly physician sessions and nursing in-services since September 2022. Full notes: `Projects/Drug Information Teaching.md`.
 
 ### Hollisbrook University Hospital — Clinical Pharmacist, Internal Medicine and Cardiology (Jul 2019 – Jun 2021)
 

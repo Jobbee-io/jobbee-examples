@@ -2,6 +2,11 @@
 
 # Thursday usability sessions: a weekly testing slot any team can use
 
+- Company: Rosterwell
+- Role: Senior Product Designer
+- Project: Thursday usability sessions
+- Dates: Jan 2024 – present
+
 Rosterwell, January 2024 to now. On my resume this is a single bullet under Rosterwell, and it isn't in my portfolio at all. It's still the project I'd most want a Staff interview to ask about, because it's a practice that now runs without me. I co-own it with Tessa, our UX researcher, and this file says which parts are hers.
 
 ## The full story

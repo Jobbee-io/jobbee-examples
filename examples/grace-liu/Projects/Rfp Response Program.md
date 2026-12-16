@@ -2,6 +2,12 @@
 
 # RFP and technical questionnaire program
 
+- Company: Cairnwatch
+- Role: Solutions Engineer, Enterprise West
+- Role: Senior Solutions Engineer, Enterprise West
+- Project: RFP and technical questionnaire program
+- Dates: Jan 2024 – present
+
 Cairnwatch, Enterprise West region. Built from January to June 2024, run through 2025, still running. On my resume it's one bullet: median SE hours per RFP 35 to 13, turnaround 11 to 5 business days, about a quarter of RFPs now declined at triage. This file covers how it works, how each number is measured, and the parts that failed first.
 
 ## The full story

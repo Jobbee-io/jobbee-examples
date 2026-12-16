@@ -2,6 +2,11 @@
 
 # Tier-1 launch: the Flowramp API platform, waitlist to GA
 
+- Company: Halyard Tools
+- Role: Staff PMM
+- Project: Flowramp
+- Dates: Jun 2019 – Jul 2020
+
 Halyard Tools, June 2019 to July 2020, with the pipeline measured for four quarters after GA (to June 2021). On my resume this is one bullet: 2,400 registrations, 61% week-4 activation, $14M influenced pipeline. This file holds the rest: the positioning options and the tests that killed two of them, the four launch stages and their exit criteria, who disagreed with me and how it was settled, the budget, every metric's definition, and what went wrong.
 
 ## What Flowramp was

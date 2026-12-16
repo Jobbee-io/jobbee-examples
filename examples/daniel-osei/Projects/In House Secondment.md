@@ -2,6 +2,11 @@
 
 # 6 months as in-house product counsel (secondment)
 
+- Company: Bramhall Sayre LLP
+- Role: Associate, Technology Transactions & M&A
+- Project: Secondment to a consumer fintech client's product counsel team
+- Dates: Jul 2022 – Dec 2022
+
 Bramhall Sayre LLP, seconded to a client's product counsel team, July–December 2022. The client was a private, late-stage consumer fintech company: a personal finance app with savings, a debit card with rewards, and payments, offered through a partner bank. 1,500–2,500 employees, a legal team of about 25, and a product counsel team of 5 reporting to an associate general counsel. On my resume this is one bullet. It gets a full file because it's the reason I'm applying for in-house jobs. It's also the honest limit of my in-house experience: 6 months, at one company. The client isn't named, and the reviews are described by type only.
 
 ## The full story

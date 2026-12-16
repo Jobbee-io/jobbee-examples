@@ -2,6 +2,11 @@
 
 # Pricing causal inference: the synthetic control that killed a rate change
 
+- Company: Halcyon Insurance
+- Role: Data Scientist II, Pricing & Experiments
+- Project: Pricing causal inference
+- Dates: Mar 2021 – Nov 2021
+
 Halcyon Insurance, March to November 2021. A VP proposed a rate-structure change for a coverage add-on, to be piloted in three test states and then rolled out. The pricing elasticity model his team relied on projected a gain of $2.3M a year. My analysis projected a loss of about $4.1M a year, and the proposal was killed. The methods doc became the company's standard for state-level policy evaluation. On my resume this is one bullet. The analysis took six weeks; the politics took most of the rest of the year. This file holds both: why synthetic control, how it was set up, the numbers and their limits, what went wrong in my own work, and who disagreed.
 
 ## The proposal, and the history behind it

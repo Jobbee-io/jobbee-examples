@@ -2,6 +2,11 @@
 
 # Paid acquisition restructure
 
+- Company: Slatebird
+- Role: Growth Marketing Manager
+- Project: Paid acquisition restructure
+- Dates: Jan 2023 – Dec 2023
+
 Slatebird, January – December 2023. On my resume this is one bullet with 4 numbers: non-brand paid CAC $2,050 → $1,380, payback 24 → 16 months, paid spend $4.2M → $3.1M a year, total new paid accounts +3%. This file holds what I found when I took the budget over, the options I turned down, the definitions agreed with finance, the 2 tests behind the changes, the rebuild, the timeline, who disagreed, the channel I cut on the wrong metric, and what's still untested.
 
 ## What I inherited

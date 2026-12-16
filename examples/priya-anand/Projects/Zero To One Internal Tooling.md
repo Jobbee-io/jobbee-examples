@@ -2,6 +2,12 @@
 
 # Zero-to-one internal tooling — the platform nobody had to adopt
 
+- Company: Ferroline Systems
+- Role: Backend Engineer, Integrations
+- Role: Product Manager, Internal Tools
+- Project: shipment exception tooling
+- Dates: 2014 – 2017
+
 Ferroline Systems, 2014–2017. I built the internal shipment-exception tool that went from one skeptical pilot team to company standard: 14 ops teams, the spreadsheets gone, and one heroic Access database unplugged. I started it as an evening project while I was a backend engineer, and finished it as Ferroline's first PM for internal products. The mechanics of adoption without authority matter more than the outcome, so they get most of this file.
 
 ## Timeline

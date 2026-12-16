@@ -2,6 +2,10 @@
 
 # The docs-contribution battle: upstream docs, merge politics, and what got merged anyway
 
+- Company: Open source
+- Project: Autoscale Collective docs contribution
+- Dates: 2021 – 2023
+
 2021 to 2023, on my own time. The upstream project was Autoscale Collective, a widely deployed cluster-autoscaling component: 9K stars, five volunteer maintainers, and docs that were load-bearing infrastructure for everyone who ran it. I tried to fix a documentation problem that everyone acknowledged and nobody was empowered to fix. On my resume it's one pointer in the open-source section. It's here because how a change lands upstream is a skill that being right doesn't replace.
 
 ## The problem

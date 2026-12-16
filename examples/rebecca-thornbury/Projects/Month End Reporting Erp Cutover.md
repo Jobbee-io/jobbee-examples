@@ -2,6 +2,11 @@
 
 # Month-end reporting through the ERP cutover
 
+- Company: Velloway Air Systems
+- Role: FP&A Analyst
+- Project: Month-end reporting through the ERP change
+- Dates: Jan 2021 – Dec 2021
+
 Velloway Air Systems, FP&A. January – December 2021; the new system went live in July 2021. On my resume this is one bullet, under a job I left in 2022. This file says which part of the ERP project was mine, which part wasn't, and how a plant controller caught a $1.3M mapping error before I did.
 
 ## The full story

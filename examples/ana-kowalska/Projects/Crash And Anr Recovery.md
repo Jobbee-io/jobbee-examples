@@ -2,6 +2,11 @@
 
 # Crash and ANR recovery on the customer app
 
+- Company: Migiem
+- Role: Senior Android Engineer
+- Project: crash and ANR recovery
+- Dates: Aug 2023 – Jan 2024
+
 Migiem, customer app, August 2023 to January 2024. The first program I started as a Senior, and the work I'd expect a Staff interview to spend the most time on. On my resume it's one bullet with three numbers.
 
 ## Where we were in July 2023

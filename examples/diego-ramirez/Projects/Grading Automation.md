@@ -2,6 +2,11 @@
 
 # Grading automation: TA work on the CS 2310 autograder
 
+- Company: Alder Ridge University
+- Role: Teaching Assistant, CS courses
+- Project: Grading automation
+- Dates: 2023 – 2024
+
 Alder Ridge University, CS 2310 Databases. I TA'd the course in fall 2023 and spring 2024 and ended up owning the autograder, first as maintenance duty and then as a rebuild. About 400 students a semester. It's the least glamorous thing I've done, and interviewers find it the most interesting, because it's a systems story with a real failure in it.
 
 ## The full story

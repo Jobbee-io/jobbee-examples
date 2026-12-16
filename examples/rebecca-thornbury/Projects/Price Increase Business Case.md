@@ -2,6 +2,11 @@
 
 # Price increase business case
 
+- Company: Quillfield Pet Foods
+- Role: Senior FP&A Analyst
+- Project: Price increase business case
+- Dates: Jun 2023 – Dec 2024
+
 Quillfield Pet Foods. Analysis June – August 2023, approved September 2023, effective January 2, 2024, results measured over FY2024. On my resume this is one bullet. This file has the options, the elasticity work, my recommendation, the one change the CFO made to it, and what actually happened, which was worse than my base case.
 
 ## The full story

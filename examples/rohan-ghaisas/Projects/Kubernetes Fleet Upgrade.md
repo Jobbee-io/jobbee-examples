@@ -2,6 +2,11 @@
 
 # Kubernetes fleet upgrade: 16 clusters, four versions, no outage
 
+- Company: Larkspan Software
+- Role: Senior Site Reliability Engineer
+- Project: Kubernetes fleet upgrade
+- Dates: Feb 2024 – Oct 2024
+
 Larkspan Software, February to October 2024. Nine months, every cluster we run, and the go/no-go call on every production hop was mine. On my resume it's one bullet. It's the project I'd expect a Staff interview to spend the most time on, so this file is long.
 
 ## Where we started

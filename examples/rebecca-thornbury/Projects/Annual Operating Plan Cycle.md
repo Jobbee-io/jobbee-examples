@@ -2,6 +2,11 @@
 
 # Annual operating plan cycle
 
+- Company: Quillfield Pet Foods
+- Role: Senior FP&A Analyst
+- Project: Annual operating plan
+- Dates: Aug 2024 – present
+
 Quillfield Pet Foods. I've led the plan for FY2025 (built August – December 2024), FY2026 (built August – December 2025), and FY2027, which goes to our board on December 9, 2026. Our fiscal year is the calendar year. On my resume this is one bullet. Most of this file is the FY2025 cycle, my first as lead, because it has a full year of results: the design, the calendar, the revenue build, the gap closed version by version, who disagreed, how the plan did against actuals, and what changed in the next 2 cycles.
 
 ## What the plan is, and why it matters here

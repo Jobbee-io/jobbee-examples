@@ -60,6 +60,7 @@ Staff Developer Advocate with an engineer's spine: 3 years building Go backend s
 - **Governance:** documented breaking-change policy since v0.7 — deprecation notices two minor versions ahead, automated migration notes in every release body. The 1.0 launch ran on this policy and zero breaking-change complaints followed it.
 - **Maintainer decisions that show the craft:** the breaking-changes policy (`Projects/Oss Maintainer Journey.md`), the toxic-contributor resolution (same file), the upstream docs merge politics (`Projects/Docs Contribution Battle.md`).
 - **Why it's employer-neutral by design:** personal project, personal time, disclosed in every onboarding — the Clarifications log in my applicant file carries the full boundary statement, because OSS status has IP dimensions and I'd rather state them than have them discovered.
+- **Autoscale Collective docs contribution.** 2021 to 2023, on my own time: small pull requests that fixed three factual errors in an upstream autoscaling project's scaling docs, then a verified, unofficial companion page. Full notes: `Projects/Docs Contribution Battle.md`.
 
 ## Talks
 

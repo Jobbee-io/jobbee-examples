@@ -2,6 +2,11 @@
 
 # Multi-region Postgres: the evaluation that ended in "don't"
 
+- Company: Northwind Labs
+- Role: Senior Backend Engineer, Data Platform
+- Project: Multi-region Postgres evaluation
+- Dates: Sep 2021 – Apr 2022
+
 Northwind Labs, data platform. September 2021 to April 2022. I ran the evaluation, recommended against the thing I was asked to evaluate, and led what we built instead. The shipment-tracking product had two large EU enterprise customers and a US federal-adjacent customer with a data-residency requirement, and "multi-region active-active Postgres" was assumed to be the answer.
 
 ## The full story

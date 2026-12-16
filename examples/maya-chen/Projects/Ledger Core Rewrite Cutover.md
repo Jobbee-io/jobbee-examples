@@ -2,6 +2,11 @@
 
 # Ledger core rewrite: the cutover
 
+- Company: Bluepeak Systems
+- Role: Senior Backend Engineer, Payments Platform
+- Project: Ledger core rewrite
+- Dates: Jan 2024 – Mar 2024
+
 Companion to `Ledger Core Rewrite.md`. This file covers the switch on January 14, 2024, the three weeks of reverse shadow after it, what broke, and the decommission in February and March. I wrote the runbook and was the cutover lead.
 
 ## Options for the switch

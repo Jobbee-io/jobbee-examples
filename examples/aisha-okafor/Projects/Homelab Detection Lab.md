@@ -2,6 +2,10 @@
 
 # Homelab detection lab
 
+- Company: Personal project
+- Project: Homelab detection lab
+- Dates: Apr 2020 – present
+
 Personal project, April 2020 to now, in a closet at home in Atlanta. On my resume it's one line under "Outside work". It's where I learned detection engineering before anyone paid me for it, and later where I taught myself web application security.
 
 ## Why

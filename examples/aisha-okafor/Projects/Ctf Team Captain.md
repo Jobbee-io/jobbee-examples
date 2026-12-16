@@ -2,6 +2,11 @@
 
 # Captain of Kudzu Overflow, a CTF team
 
+- Company: Personal project
+- Role: Captain
+- Project: Kudzu Overflow
+- Dates: 2020 – present
+
 Kudzu Overflow, an amateur capture-the-flag team, 2020 to now. I co-founded it and have been captain since January 2022. On my resume it's one line under "Outside work". This file covers what the captain does, our results, and the three times I got it wrong.
 
 ## What it is

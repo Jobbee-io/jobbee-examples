@@ -2,6 +2,11 @@
 
 # Heart failure discharge study: a poster and a brief report
 
+- Company: Hollisbrook University Hospital
+- Role: Clinical Pharmacist Specialist, Cardiology
+- Project: Heart failure discharge study
+- Dates: Jul 2021 – Nov 2024
+
 Hollisbrook University Hospital, cardiology teaching services. The checklist started in January 2022; the study covered July 2021 to June 2022; the poster was at the Northeast Cardiovascular Pharmacotherapy Symposium in October 2023; the brief report was published in a peer-reviewed hospital pharmacy journal in November 2024. I designed the checklist and the study and was senior author on both. On my resume this is one bullet under experience and two lines under publications. This file holds the design, the definitions, the rejection, and the confounder I almost buried. It's my one peer-reviewed publication, and I'd rather an interviewer hear its weaknesses from me. All results are aggregates. The project was reviewed as quality improvement, and no patient-level data left the hospital.
 
 ## What it was, and why

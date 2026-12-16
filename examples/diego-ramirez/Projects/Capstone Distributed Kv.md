@@ -2,6 +2,10 @@
 
 # Distributed KV store with Raft: senior capstone
 
+- Company: Education (Alder Ridge University)
+- Project: Distributed KV store with Raft
+- Dates: Jan 2026 – May 2026
+
 Alder Ridge University, senior capstone (CS 4900, systems track), January to May 2026. Solo. Go, about 5,600 lines with tests. Chosen as one of 8 of 96 teams to demo at the capstone showcase. My resume has four lines on it. This file has the design decisions, the numbers and how I measured them, the bugs, and what I cut. It's the project I expect to be asked about most.
 
 ## Context

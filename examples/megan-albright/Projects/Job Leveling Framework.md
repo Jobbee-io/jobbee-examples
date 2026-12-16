@@ -2,6 +2,11 @@
 
 # Job leveling framework: 634 titles to 211 jobs
 
+- Company: Orrinvale Health
+- Role: Compensation Partner
+- Project: Job leveling framework
+- Dates: Oct 2022 – Jul 2023
+
 Orrinvale Health, October 2022 to July 2023. My first large project there, and the base that the pay equity audit, every merit cycle and the promotion guideline sit on. On my resume it's one bullet. This file holds the options I rejected, the design and the arguments over it, how the mapping and the ranges were built, the cost, the appeals, the launch mistakes, and what still isn't solved. All figures are aggregates.
 
 ## What it was and why

@@ -2,6 +2,11 @@
 
 # Data contracts rollout
 
+- Company: Pennacott Home
+- Role: Senior Data Engineer, Data Platform
+- Project: data contracts program
+- Dates: Jun 2025 – Feb 2026
+
 Pennacott Home, June 2025 to February 2026. I proposed it, designed it and ran it. It was unfinished when I was laid off: 31 of 40 planned contracts in place. On my resume it's one bullet. It's also my real answer to "how do you handle upstream changes you don't control?". This file holds what a contract meant for us, how the checks work, how teams adopted it, what the numbers mean, and where I went wrong.
 
 ## The full story

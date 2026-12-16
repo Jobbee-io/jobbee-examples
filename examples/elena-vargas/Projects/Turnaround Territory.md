@@ -2,6 +2,11 @@
 
 # Turnaround territory — bottom decile to 120% at Fennec
 
+- Company: Fennec Systems
+- Role: Enterprise AE
+- Project: Turnaround territory
+- Dates: Apr 2021 – Dec 2022
+
 Fennec Systems, April 2021 to December 2022. I joined Fennec in April 2021 into a carved-together territory that had produced **$1.1M closed the prior year against a $3.4M peer average**, bottom decile of an eight-AE org. In 2022 the same patch closed **$6.5M, 120% of a $5.4M plan**, and I was promoted to Principal AE in January 2023 on the result. This file is what I changed, what the numbers show, and the luck I'm not going to pretend wasn't there.
 
 ## The full story

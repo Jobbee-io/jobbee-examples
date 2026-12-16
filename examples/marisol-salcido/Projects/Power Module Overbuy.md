@@ -2,6 +2,12 @@
 
 # The power module overbuy
 
+- Company: Verdillo Power Systems
+- Role: Commodity Manager, Electronic Components
+- Role: Senior Strategic Sourcing Lead, Power Electronics
+- Project: Power module overbuy
+- Dates: Aug 2022 – Sep 2024
+
 Verdillo Power Systems, August 2022 – September 2024. The most expensive decision of my career, about $1.9M. On my resume it appears only under failures, not as an experience bullet, because it isn't an accomplishment. This file holds the decision, what I knew when I made it, the cost against a stated baseline, and the rules it produced.
 
 ## The full story

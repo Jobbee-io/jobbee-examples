@@ -2,6 +2,12 @@
 
 # Pay equity audit: the first one, under privilege
 
+- Company: Orrinvale Health
+- Role: Compensation Partner
+- Role: Total Rewards Partner
+- Project: First pay equity audit
+- Dates: Sep 2023 – Apr 2024
+
 Orrinvale Health, September 2023 to April 2024. On my resume this is one bullet with the before and after. The audit was run at the direction of outside counsel, so the model details and the results by job stay with the company. This file holds the method, my role, my mistakes, and the aggregate numbers the company itself shared with all employees in May 2024. No individual's pay appears here, and no group smaller than 10.
 
 ## The full story

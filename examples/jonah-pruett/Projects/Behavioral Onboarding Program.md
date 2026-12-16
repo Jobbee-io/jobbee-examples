@@ -2,6 +2,11 @@
 
 # Behavioral onboarding program
 
+- Company: Dispatchwell
+- Role: Growth Marketing Manager, Lifecycle
+- Project: Onboarding program
+- Dates: Mar 2021 – Dec 2021
+
 Dispatchwell, March – December 2021. My first project after moving from paid acquisition into lifecycle. On my resume this is one bullet under Dispatchwell with 3 numbers. This file holds where the trials were stalling, the hypothesis, the test design, the result, what went wrong in week 1, and what shipped.
 
 ## The full story

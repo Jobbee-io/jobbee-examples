@@ -2,6 +2,11 @@
 
 # API sunset — retiring legacy v1 with 4,000 dependent customers
 
+- Company: Cassline
+- Role: Principal Product Manager, Developer Platform
+- Project: Retired legacy API v1
+- Dates: Apr 2023 – Jan 2025
+
 Cassline, April 2023 to October 2024, with the last contractual extension closed in January 2025. I ran the program to retire v1 of the public API: 4,000 dependent customers, zero incidents at cutover, 94% migrated before the hard date. It also includes the one whale we nearly lost, because I segmented by the wrong measure and ran a relationship like a program. The versioning policy that came out of this program is in `Projects/Developer Api Platform.md`.
 
 "Customers" here means billing accounts with at least one v1 call in the 90 days before the announcement. That count includes direct merchants who had integrated v1 themselves before the developer platform existed, not only platform partners. That's why it's larger than the partner count in the platform file.

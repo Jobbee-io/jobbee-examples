@@ -22,6 +22,7 @@ Senior data scientist, six years in, specializing in experimentation and causal 
 
 - First experimentation-focused DS at the company; inherited a world of "we shipped it, we think it worked." Built the practice: experiment review standards, a lightweight A/B platform wrapper, and the cultural muscle of pre-registered metrics.
 - **Marketplace matching analysis (2023):** an observational analysis of buyer–seller matching that led to changing the matching weights — measured **+6.2% in marketplace liquidity** (seller response rate to first contact) in the confirming A/B that followed. Full story: `Projects/Marketplace Matching Analysis.md`.
+- **Experimentation platform migration (2022–2024).** Replaced ad-hoc A/B testing with a thin in-house platform and written standards, after an audit of 61 earlier experiments. Full notes: `Projects/Experimentation Platform Migration.md`.
 - Designed the guardrail-metric system for all experiments (see `Projects/Experimentation Platform Migration.md`): every experiment declares, before launch, the metrics it is not allowed to hurt. Boring, mandatory, and the reason two harmful launches were caught in review.
 - Ran ~40 experiments to decision through 2023–2025; killed roughly half in analysis, which I consider the function working.
 - Mentored two junior DS; ran the internal "causal inference for product people" seminar, 6 sessions, attended by product managers voluntarily (the only seminar in company history with waiting-list energy, per the internal survey).
@@ -33,6 +34,7 @@ Senior data scientist, six years in, specializing in experimentation and causal 
 - Built the CUPED-style variance-reduction layer for renewal experiments: average **31% variance reduction**, cutting required experiment durations by roughly a third for typical effect sizes. This one number changed the experimentation calendar more than any single test.
 - Bayesian hierarchical models for small-state pricing: three states with too little data for classical rate indications; the partial-pooling approach gave credible estimates where the classical method returned noise, and the pricing committee used them.
 - Owned the claims-severity dataset (2.1B rows, BigQuery): dbt models, documentation, and the data-contract discipline that let analysts self-serve without paging me. I was deliberately *not* the SQL person here, and the structure is why.
+- **Churn model postmortem (2020).** A policy-renewal churn model that scored 0.84 AUC offline and was killed in final review for label leakage; the failure is indexed below. Full notes: `Projects/Churn Model Postmortem.md`.
 
 ### Pelgrave Analytics (consultancy) — Associate Data Scientist
 *Jul 2018 – May 2019 · Raleigh, NC*

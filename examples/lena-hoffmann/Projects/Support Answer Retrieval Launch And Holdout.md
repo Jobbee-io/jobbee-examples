@@ -2,6 +2,12 @@
 
 # Support answer retrieval: launch, holdout test and the deflection number
 
+- Company: Gablewright Software
+- Role: Machine Learning Engineer
+- Role: Senior Machine Learning Engineer, Applied AI
+- Project: Help assistant retrieval
+- Dates: Feb 2024 – Apr 2026
+
 Companion file to `Support Answer Retrieval.md`, the overview. This one covers how the assistant reached customers and how we measured whether it helped: the pilot, the holdout design, the deflection definition and why it has that form, the 44% number I had to correct, and the 2026 re-run.
 
 ## The pilot (February to April 2024)

@@ -50,6 +50,7 @@ Enterprise AE, 13 years in revenue roles (2013–present, SDR start), 10 of them
 *Apr 2021 – Dec 2024 · Austin · acquired Oct 2024; stayed through transition*
 
 - Joined to rebuild a carved-together territory that had produced $1.1M the prior year against a $3.4M peer average — bottom decile. Ran the turnaround (`Projects/Turnaround Territory.md`): territory to **$6.5M closed in 2022 (120%)**, promoted to Principal AE January 2023 on that result.
+- **Turnaround territory.** Rebuilt a carved-together territory from a named-account plan, with disqualification discipline and a pilot as the first motion, from $1.1M the prior year to $6.5M closed in 2022. Full notes: `Projects/Turnaround Territory.md`.
 - **Harvestlane Foods** ($1.5M TCV / $500K ACV × 3yr): the flagship — 14-month cycle, nine-person committee, saved by a 60-store pilot I proposed when the committee was ready to no-vote. Full story: `Projects/The 1.5m Three Year Deal.md`.
 - **Rivermont Health** ($420K ACV): died in security review in August 2022 and came back — closed June 2023. The pre-emption process I built from that loss became my standard on every deal since: `Projects/Procurement Security Win.md`.
 - **Junipertree Insurance** ($510K ACV, 3yr): my champion was laid off in a reorg at month 11 of a 16-month cycle; the deal survived because I was multi-threaded across 11 stakeholders before I needed to be.

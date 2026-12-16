@@ -2,6 +2,11 @@
 
 # Ledger core rewrite: the parallel run
 
+- Company: Bluepeak Systems
+- Role: Senior Backend Engineer, Payments Platform
+- Project: Ledger core rewrite
+- Dates: Nov 2023 – Jan 2024
+
 Companion to `Ledger Core Rewrite.md`. This file covers the nine weeks, November 6, 2023 to January 7, 2024, when the old and new ledgers ran side by side and a continuous diff compared them. I designed the diff's matching logic, ran the daily triage and wrote the exit criteria.
 
 ## What "equivalent" had to mean

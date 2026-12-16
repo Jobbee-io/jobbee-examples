@@ -2,6 +2,11 @@
 
 # Design system rebuild
 
+- Company: Shelfwright
+- Role: Senior Frontend Engineer
+- Project: Design system rebuild
+- Dates: Mar 2021 – Dec 2022
+
 Shelfwright, Web Platform team. The build ran from March 2021 to December 2022, and I tracked adoption through December 2023. On my resume it's two bullets: the rebuild and the merchant theming model. Of everything I've done, it's the closest to the Staff role I want: 21 months as technical lead, 11 product teams to win over, and the storefront branding of every retailer on the platform (about 1,400 today) riding on one API I designed.
 
 ## Where we started

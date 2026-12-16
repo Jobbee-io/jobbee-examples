@@ -23,6 +23,7 @@ Data engineer, about 10 years in data. Most recently Senior Data Engineer on the
 - Laid off on March 3, 2026, in a reduction of about 22% of Pennacott Home (roughly 140 of 640 people). Not performance-related. Last working day March 24, after a three-week handover I ran.
 - April 2026: four weeks off, on purpose.
 - May 2026 – present: built and run a pipeline on a city's open transit feed (GTFS static and GTFS-realtime): Python poller, Iceberg tables, dbt with DuckDB, Airflow 3. 146 days of data through October 31, about 147M vehicle positions, about $16 a month to run. Full notes: `Projects/Open Transit Feed Pipeline.md`.
+- **Open transit feed pipeline.** A personal project, built and run alone on a city's open transit feed, from May 2026. Full notes: `Projects/Open Transit Feed Pipeline.md`.
 - Aug 17 – Sep 18, 2026: 5-week paid contract for a 40-person regional food distributor (name under NDA). Moved 31 nightly reports off one cron server onto Airflow and dbt, with a runbook their IT lead now uses.
 - Sep – Oct 2026: Flink DataStream and SQL APIs on toy jobs. Learning, not experience.
 

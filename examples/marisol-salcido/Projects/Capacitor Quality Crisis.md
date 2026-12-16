@@ -2,6 +2,11 @@
 
 # The DC-link capacitor quality crisis
 
+- Company: Verdillo Power Systems
+- Role: Senior Strategic Sourcing Lead, Power Electronics
+- Project: DC-link capacitor quality crisis
+- Dates: Feb 2024 – Jan 2025
+
 Verdillo Power Systems, February 2024 – January 2025. I was the Senior Strategic Sourcing Lead for power electronics, and film capacitors were one of my categories. On my resume this is one bullet. This file holds the timeline, what I owned and what quality and field service owned, the options at each decision, how the second source was chosen, the claim round by round, the cost and the recovery with their definitions, and the warning sign I read past 3 months earlier.
 
 ## What happened

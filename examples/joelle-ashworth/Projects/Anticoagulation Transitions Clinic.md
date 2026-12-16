@@ -2,6 +2,11 @@
 
 # Anticoagulation Transitions Clinic
 
+- Company: Hollisbrook University Hospital
+- Role: Clinical Pharmacist Specialist, Cardiology
+- Project: Anticoagulation Transitions Clinic
+- Dates: Sep 2021 – present
+
 Hollisbrook University Hospital, Philadelphia. Proposed September 2021, first visit February 2022, still running. I built it and I run it. On my resume it's one bullet, but it's the project I'd expect an interviewer to spend the most time on, so it has 2 companion files. Companion files: `Anticoagulation Transitions Clinic Protocol and Practice Agreement.md` (who is referred, what happens at a visit, and what the pharmacist may and may not do under the agreement) and `Anticoagulation Transitions Clinic Outcomes Measurement.md` (how each outcome is defined and counted, the comparison and its weaknesses, and how the budget case was built). Every number is an aggregate from the clinic's quality reports. There are no patient details in any of the 3 files.
 
 ## What it is, and why

@@ -2,6 +2,12 @@
 
 # SDR to enterprise AE — the path as a project
 
+- Company: Corvidale Systems
+- Role: SDR
+- Role: SDR Team Lead
+- Project: First Call
+- Dates: Sep 2013 – Dec 2015
+
 Corvidale Systems, September 2013 to December 2015, plus the parts that kept running after I left. Two things in one file: the mentoring program I built for SDRs, and how I engineered my own move off the SDR rung.
 
 ## The starting point

@@ -2,6 +2,11 @@
 
 # The class schedule redesign that lost, and the rollback
 
+- Company: Rosterwell
+- Role: Senior Product Designer
+- Project: Class schedule redesign, rolled back
+- Dates: Jun 2023 – Aug 2023
+
 Rosterwell, Member App team, June to August 2023, with a follow-up shipped in December 2023. My first project as a Senior Product Designer. On the resume it's one bullet, plus a line each in the numbers and failures lists; it isn't in my portfolio. It changed how I test, and it's the reason the Thursday usability sessions exist.
 
 ## The design, and the evidence I had

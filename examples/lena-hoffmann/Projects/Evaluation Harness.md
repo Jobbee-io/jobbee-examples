@@ -2,6 +2,12 @@
 
 # Evaluation harness: offline evals, a human review loop, and the regression it caught
 
+- Company: Gablewright Software
+- Role: Machine Learning Engineer
+- Role: Senior Machine Learning Engineer, Applied AI
+- Project: Evaluation harness
+- Dates: Nov 2023 – present
+
 Gablewright Software, Applied AI team. First version November 2023, a merge gate since March 2024, still running. On my resume it's one bullet. This file holds the options I weighed, how the golden set is built and versioned, how the judge is checked against people, the statistics behind the gate, the weekly human review, the regression it caught in February 2025, my mistakes building it, and what it still can't see.
 
 ## The full story

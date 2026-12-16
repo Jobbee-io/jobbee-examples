@@ -2,6 +2,11 @@
 
 # Follow-the-sun on-call between Pune and Columbus
 
+- Company: Larkspan Software
+- Role: Senior Site Reliability Engineer
+- Project: Follow-the-sun on-call between Pune and Columbus
+- Dates: Sep 2024 – present
+
 Larkspan Software. Designed September to December 2024, live 6 January 2025, measured through September 2025, and still running. On my resume it's one bullet with two numbers. For the roles I'm applying to, it's the most relevant thing I've built: a US or European company hiring an SRE in India is usually buying the India leg of a rotation like this one, and I built one from that side.
 
 ## The problem

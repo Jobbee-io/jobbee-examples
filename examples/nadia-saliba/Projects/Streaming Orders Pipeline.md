@@ -2,6 +2,11 @@
 
 # Streaming orders pipeline
 
+- Company: Pennacott Home
+- Role: Senior Data Engineer, Data Platform
+- Project: streaming orders pipeline
+- Dates: Sep 2024 – Mar 2026
+
 Pennacott Home, data platform team. Designed in September 2024, built from October 2024 to February 2025 around a code freeze for peak season, live in March 2025, and run by me until March 2026. I designed it and wrote most of it. On my resume it's one bullet with the freshness number. This file holds the options, the design down to the merge conditions, the delivery semantics, late data, how we checked it, the timeline, what broke and what it didn't cover.
 
 ## Why

@@ -27,6 +27,7 @@ Tempe, AZ. Privately held maker of industrial UPS systems and power conversion s
 - **S&OP (2023–2024).** Designed and ran monthly sales and operations planning for the energy storage business unit for 14 cycles; forecast accuracy 58% → 74%, raw-material days of supply 112 → 74. Full notes: `Projects/Sales And Operations Planning.md`.
 - **Single-source risk review (2023–2024).** Reviewed 214 single-source parts with engineering; 37 rated critical. 26 of the 37 have a qualified alternate as of October 2026.
 - **IGBT module agreements (2025–2026)** with ±25% quantity flex at 90 days' notice. We used the flex in 2025 when a customer project slipped.
+- **Power module overbuy.** Full notes: `Projects/Power Module Overbuy.md`.
 
 ### Verdillo Power Systems — Commodity Manager, Electronic Components (May 2019 – Feb 2023)
 
@@ -43,6 +44,7 @@ Chandler, AZ. Contract electronics manufacturer, about $380M revenue. Bought bar
 - Consolidated bare-board suppliers from 7 to 4 (2018): $610K a year in negotiated savings against the last price paid.
 - Expedite fees and premium freight on my part numbers: $214K (2017) → $78K (2018). The cause was stale lead times in the ERP; I corrected 640 of them with supplier confirmations. Full notes: `Projects/Lead Time Cleanup.md`.
 - Supplier on-time delivery 81% → 93% (PO lines received no more than 2 days after the supplier's confirmed date), through monthly scorecards reviewed with each supplier.
+- **Lead time cleanup.** Full notes: `Projects/Lead Time Cleanup.md`.
 
 ### Earlier
 
@@ -76,7 +78,7 @@ Chandler, AZ. Contract electronics manufacturer, about $380M revenue. Bought bar
 
 ## Failures, indexed honestly
 
-- **The power module overbuy (2022–2024).** I recommended a 12-month non-cancellable order for 100% of the 2023 forecast. Demand came in 34% below it. Cost about $1.9M. It isn't anywhere else on this resume, because it isn't an accomplishment. Full notes: `Projects/Power Module Overbuy.md`.
+- **The power module overbuy (2022–2024).** I recommended a 12-month non-cancellable order for 100% of the 2023 forecast. Demand came in 34% below it. Cost about $1.9M. Its only other place on this resume is a one-line name in my Senior Strategic Sourcing Lead entry, because it isn't an accomplishment. Full notes: `Projects/Power Module Overbuy.md`.
 - Waiting 7 weeks for a distributor's "allocation will ease" before starting the microcontroller second source. About $250K of the broker premium came from those weeks.
 - Missing a supplier's film change that was on a slide in front of me, 3 months before the capacitor failures.
 - A core-material price error in my first magnetics model, which the supplier's engineer found in the first session.

@@ -2,6 +2,11 @@
 
 # Driver-based forecast rebuild
 
+- Company: Quillfield Pet Foods
+- Role: Senior FP&A Analyst
+- Project: Driver-based forecast rebuild
+- Dates: Sep 2022 – Mar 2023
+
 Quillfield Pet Foods, FP&A. Designed and built September 2022 – March 2023, live from the April 2023 forecast. On my resume this is one bullet with 3 numbers. It's the project I'd use to answer "how do you build a forecast", so this file has the whole model: the options I rejected, every driver and its definition, the data behind it, the parallel run and the 2 months when the new model did worse than the old one, who pushed back, and what still isn't solved.
 
 ## What it replaced, and why

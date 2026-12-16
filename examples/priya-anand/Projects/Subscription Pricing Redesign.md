@@ -2,6 +2,11 @@
 
 # Subscription pricing redesign — the experiment that beat my hypothesis
 
+- Company: Cartway
+- Role: Lead PM, Seller Payments
+- Project: Subscription pricing redesign for seller tooling
+- Dates: 2020
+
 Cartway, 2020. I led the pricing overhaul for seller tooling: analytics, automation and reporting, sold as subscription tiers above the free marketplace account. The experiment contradicted my hypothesis. I designed the test and wrote the hypothesis and the memo; our analyst ran the statistics; two engineers built the tiers.
 
 ## Starting state

@@ -2,6 +2,11 @@
 
 # Build system consolidation: five systems to one
 
+- Company: Grousemont Systems
+- Role: Senior Staff Engineer, Developer Productivity
+- Project: Build consolidation
+- Dates: Feb 2021 – Feb 2022
+
 Grousemont Systems, February 2021 to February 2022. The division Cinderpeak had been folded into (about 800 engineers) ran five build systems across 650 repos. I was the Senior Staff Engineer in its Developer Productivity group and ran the consolidation end to end: the audit, the choice, the migration and the decommissioning. Build systems are my origin story, and this is the project I'd spend an interview on. This file is the overview.
 
 Companion files: `Build System Consolidation Decision.md` (the options doc, the scoring and the two escalations that settled it), `Build System Consolidation Migration.md` (batches, the transpiler, what broke, the holdout, and the decommissioning).

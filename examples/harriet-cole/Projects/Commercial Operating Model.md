@@ -2,6 +2,11 @@
 
 # Operating model redesign for an online fashion retailer's commercial function
 
+- Company: Corriemoor Partners
+- Role: Senior Consultant
+- Project: Operating model redesign of the commercial function at a UK online fashion retailer
+- Dates: Sep 2025 – Feb 2026
+
 Corriemoor Partners, for a UK online fashion retailer. September 2025 – February 2026, plus a 90-day review in June 2026, as the day-to-day engagement lead. On my resume this is one bullet with 4 numbers. This file holds the decisions, the people consequences, how each number is counted, and 2 mistakes that cost the client 3 weeks and some trust.
 
 ## The full story

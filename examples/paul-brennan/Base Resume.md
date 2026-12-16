@@ -45,6 +45,7 @@ Scheduling and dispatch software for trade contractors (HVAC, plumbing, electric
 ### Earlier (2004–2012, summarized on purpose)
 
 - **Brightkettle Studio, Kansas City — Web Developer → Senior Interactive Developer (Sep 2006 – Apr 2012).** Interactive agency of about 30 people with museum, education and cultural clients. Flash and ActionScript 3 interactives, then HTML, CSS and jQuery. Led a team of 3 developers from 2010 to 2012, including their reviews; that's where I learned I want to stay an IC. Rebuilt a science museum's Flash classroom interactive in HTML5 for iPads in 2011. Full notes: `Projects/Flash To Html5 Rebuild.md`.
+  - **Flash to HTML5 rebuild.** Rebuilt a science museum's Flash classroom interactive for iPads, February to June 2011. Full notes: `Projects/Flash To Html5 Rebuild.md`.
 - **Fernhollow Digital, Kansas City — Junior Web Developer (Mar 2004 – Aug 2006).** About 60 small-business sites. Moved the agency from table layouts to CSS layouts in 2005, and spent a lot of time on Internet Explorer 6 bugs.
 
 ---

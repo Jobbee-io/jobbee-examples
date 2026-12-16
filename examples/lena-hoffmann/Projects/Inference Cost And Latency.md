@@ -2,6 +2,11 @@
 
 # Inference cost and latency: from $0.30 to $0.11 a conversation
 
+- Company: Gablewright Software
+- Role: Senior Machine Learning Engineer, Applied AI
+- Project: Inference cost and latency
+- Dates: Sep 2025 – Feb 2026
+
 Gablewright Software, Applied AI team. September 2025 to February 2026. On my resume this is one bullet with 3 numbers. This file holds where the money and the time went, what each change saved, how we kept quality from sliding, the 2 changes that broke, and a readout I had to correct.
 
 ## The full story

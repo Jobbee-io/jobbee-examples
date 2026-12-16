@@ -2,6 +2,11 @@
 
 # The three-week handover
 
+- Company: Pennacott Home
+- Role: Senior Data Engineer, Data Platform
+- Project: three-week handover
+- Dates: Mar 2026 – Mar 2026
+
 Pennacott Home, March 3 to March 24, 2026. In my base resume this is one bullet, and it isn't on my one-page resume at all. It's my specific answer to "tell me about the layoff" and "how do you hand over work?".
 
 ## What happened

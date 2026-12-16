@@ -2,6 +2,11 @@
 
 # Developer-trust turnaround: 18 months at Verity Cloud
 
+- Company: Verity Cloud
+- Role: Principal PMM, Developer Products
+- Project: Developer-trust turnaround
+- Dates: Feb 2022 – Aug 2023
+
 Verity Cloud, February 2022 to August 2023, with the measurement panel still running through 2024. When I joined, the developer community around Verity's platform products didn't just dislike the company; it discounted everything Verity said. The community was a practitioner forum and the public issue trackers for the platform SDKs and CLI. My sentiment panel's first reading was −34. Eighteen months later it was +12. On my resume this sits behind the bullet about rebuilding the developer-relations partnership. This file holds the diagnosis, the three programs that worked, the one that backfired, how the panel works and why its numbers are noisy, who disagreed, and what still isn't solved.
 
 ## Diagnosis first

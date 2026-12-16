@@ -2,6 +2,11 @@
 
 # Germany market entry: the recommendation was no
 
+- Company: Corriemoor Partners
+- Role: Senior Consultant
+- Project: Market entry assessment for a UK business payments fintech
+- Dates: Sep 2024 – Nov 2024
+
 Corriemoor Partners, for a UK business payments fintech. 9 September – 15 November 2024, 10 weeks, as a Senior Consultant. On my resume this is one bullet. This file holds how we got to "don't enter", what I built, the paid test that settled it, what the client did with the answer, and what I got wrong. It's my clearest example of changing a decision with evidence.
 
 ## What it was, and why

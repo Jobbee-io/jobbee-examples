@@ -2,6 +2,11 @@
 
 # Referral program
 
+- Company: Slatebird
+- Role: Senior Growth Marketing Manager
+- Project: Referral program
+- Dates: Jan 2025 – Dec 2025
+
 Slatebird, January – December 2025. On my resume this is a single bullet: 3.7% of new paid accounts against a 10% goal, about 40% of them incremental, kept in maintenance mode. This file holds where the goal came from, how I measured incrementality, the fraud I didn't plan for, and why the reward didn't motivate the people it was meant for.
 
 ## The full story

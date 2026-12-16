@@ -2,6 +2,11 @@
 
 # Sales comp plan redesign: paying on margin, not revenue
 
+- Company: Brandvold Controls
+- Role: Senior Compensation Analyst
+- Project: Sales compensation redesign
+- Dates: Apr 2020 – Dec 2020
+
 Brandvold Controls, April to December 2020, live January 1, 2021. I was a senior compensation analyst. On my resume this is one bullet. This file holds the design, the model, who decided what, and the 3 things that went wrong in the first year. All figures are aggregates; no individual rep's pay appears here.
 
 ## The full story

@@ -2,6 +2,11 @@
 
 # Positioning-failure postmortem: the repositioning the market rejected
 
+- Company: Verity Cloud
+- Role: Principal PMM, Developer Products
+- Project: The repositioning that failed
+- Dates: Jan 2024 – Aug 2024
+
 Verity Cloud, January to August 2024. I tried to move Workflowline, Verity's legacy workflow product, into the "modern platform" story the Ledgerline launch had set up. Workflowline is a pipeline orchestrator from 2018 with 1,900 enterprise customers. Two quarters later the market had answered with silence, an analyst note calling the story "unearned," and $1.1M of spend with nothing to show. I keep this failure on the first page of my resume, because my one successful repositioning, at Halyard Tools in 2019, only means something next to it. This is the postmortem as I presented it internally, shortened.
 
 ## The full story

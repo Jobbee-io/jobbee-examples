@@ -2,6 +2,11 @@
 
 # Offline sync for couriers: eight weeks from requirements to production
 
+- Company: Migiem
+- Role: Senior Android Engineer
+- Project: offline-first delivery status sync
+- Dates: Feb 2025 – Mar 2025
+
 Migiem, courier app, 3 February to 28 March 2025. A normal feature, and one bullet on my resume.
 
 ## The full story

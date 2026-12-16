@@ -2,6 +2,11 @@
 
 # Incident command during a cloud-region outage
 
+- Company: Larkspan Software
+- Role: Senior Site Reliability Engineer
+- Project: Region-outage incident command
+- Dates: Oct 2025 – Oct 2025
+
 Larkspan Software, Tuesday 14 October 2025, 11:52 IST to 00:40 IST: 12 hours 48 minutes. One bullet on my resume. Times are IST; US Eastern was 9.5 hours behind.
 
 Our cloud provider's primary US East region began returning errors from object storage and its message queue. Our database and compute there stayed healthy, so only invoice ingestion broke (uploaded files go to storage, and a queue feeds the workers that read them). Approvals, payments and search kept working.

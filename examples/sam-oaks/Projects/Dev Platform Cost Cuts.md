@@ -2,6 +2,11 @@
 
 # Developer platform cost reduction program
 
+- Company: Fernbrook Systems
+- Role: Staff Engineer / Team Lead, Platform & Developer Experience
+- Project: Infra cost program
+- Dates: Oct 2023 – Oct 2024
+
 Fernbrook Systems, Platform & Developer Experience, October 2023 to October 2024. Annual infrastructure spend $6.1M → $4.3M (−29%) across 46 teams. I ran the program: built the cost model, found the money, priced the latency cost of every cut, and handled the politics, including two cuts I argued for and lost. The resume has one bullet. This file has the method, the numbers and their definitions, the timeline, and what's still unsolved.
 
 ## How it started

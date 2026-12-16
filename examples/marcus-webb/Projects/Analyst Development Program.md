@@ -2,6 +2,11 @@
 
 # Analyst development program — rebuilding training and staffing
 
+- Company: Halstead Partners
+- Role: Director, Technology & Fintech Coverage
+- Project: Analyst development program
+- Dates: 2022 – present
+
 Halstead Partners, 2022–2023, still running. I designed and ran the overhaul of analyst training and staffing at a 60-person M&A boutique, after two exit-survey cycles in a row showed the same failure modes. Twelve-month analyst attrition fell from 31% to 14%. I did it alongside a full deal load; one managing partner sponsored it.
 
 ## The full story

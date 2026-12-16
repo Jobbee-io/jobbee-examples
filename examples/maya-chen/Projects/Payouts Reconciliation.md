@@ -2,6 +2,12 @@
 
 # Payouts reconciliation: nine weeks from a finance request to production
 
+- Company: Cartway
+- Role: Backend Engineer
+- Role: Senior Backend Engineer, Payments
+- Project: Payouts reconciliation
+- Dates: Jan 2019 – Mar 2019
+
 Cartway, marketplace payments. Requirements in early January 2019, in production March 11, 2019. On my resume it's one line: "Built nightly reconciliation for marketplace payouts; unexplained balance days went from ~6/month to zero." This file is what's behind that line, because "how did you build something for people who aren't engineers" comes up in almost every loop.
 
 ## The request

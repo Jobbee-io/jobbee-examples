@@ -2,6 +2,12 @@
 
 # From backend engineer to solutions engineer
 
+- Company: Cairnwatch
+- Role: Senior Backend Engineer, Ingest Pipeline
+- Role: Solutions Engineer, Enterprise West
+- Project: From backend engineer to solutions engineer
+- Dates: 2021 – 2022
+
 Cairnwatch, from mid-2021, when I was asked, through 2022, my first full year in presales. On my resume it's one bullet under the SE role. Every presales interview asks why I left engineering and whether I'd go back.
 
 ## The full story

@@ -2,6 +2,11 @@
 
 # Grocery cost programme: the store labour model
 
+- Company: Corriemoor Partners
+- Role: Consultant
+- Project: Cost programme for a UK grocery retailer
+- Dates: Mar 2022 – Oct 2022
+
 Companion to `Grocery Cost Transformation.md`, the overview of this engagement. This file covers the model I built for the store labour workstream: its structure, the data, the time standards, how the opportunity was sized, how I validated it, why the pilot failed, and how I rebuilt it.
 
 ## What the model answers

@@ -21,6 +21,7 @@ Product leader in payments and developer platforms. Nine years as PM after four 
 *Mar 2021 – present · Toronto (remote-first team)*
 
 - Own the public developer platform: APIs, SDKs, docs, pricing, partner-facing tooling. Grew integrated partners from ~400 to **2,300** and API traffic from 6B to **41B calls/month**.
+- **Developer API platform.** Full notes: `Projects/Developer Api Platform.md`.
 - **Platform build-vs-buy decision (2022).** Wrote the doc that chose "buy the tokenization core, build the orchestration layer" over building both. Saved an estimated 9–12 engineer-months in year one; the honest entry in the ledger is that the vendor's roadmap misaligned twice and we paid for two escalations to get what we needed. Full story: `Projects/Developer Api Platform.md`.
 - **Retired legacy API v1** — 4,000 dependent customers, some of them whales. Ran the migration program (deprecation runway, migration tooling, office hours, dedicated big-account plans) to a zero-incident cutover; the one whale we nearly lost, I called myself. Full story: `Projects/Api Sunset Legacy V1.md`.
 - Designed the usage-based pricing model for API consumption, replacing flat tiers. Revenue on metered plans grew 34% in the first year; churn on the largest tier went *up* briefly during the transition, which I consider a data point in favor of honesty in pricing comms, and which I wrote up as such.

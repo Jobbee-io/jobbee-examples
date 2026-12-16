@@ -2,6 +2,11 @@
 
 # Factor Xa reversal: a formulary review for the P&T committee
 
+- Company: Hollisbrook University Hospital
+- Role: Clinical Pharmacist Specialist, Cardiology
+- Project: Factor Xa reversal formulary review
+- Dates: Jan 2023 – Sep 2024
+
 Hollisbrook Health, system pharmacy and therapeutics (P&T) committee. January to June 2023, with a re-review in September 2024. I led the review and wrote the monograph and the drug-use evaluation. On my resume it's one bullet. This file holds the evidence question, the options, the people involved, the version the committee sent back, and how each number is defined. All counts are aggregates from the drug-use evaluation; there are no patient details here.
 
 ## The question

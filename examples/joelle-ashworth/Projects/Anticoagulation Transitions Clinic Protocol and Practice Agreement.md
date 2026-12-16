@@ -2,6 +2,11 @@
 
 # Anticoagulation Transitions Clinic: protocol and collaborative practice agreement
 
+- Company: Hollisbrook University Hospital
+- Role: Clinical Pharmacist Specialist, Cardiology
+- Project: Anticoagulation Transitions Clinic
+- Dates: Sep 2021 – present
+
 Companion to `Anticoagulation Transitions Clinic.md`, the overview.
 
 I wrote the protocol and the agreement. They're described here in general clinical terms, with no patient details and nothing copied from a patient record.

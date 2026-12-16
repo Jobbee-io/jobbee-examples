@@ -2,6 +2,10 @@
 
 # Open transit feed pipeline
 
+- Company: Personal project
+- Project: Open transit feed pipeline
+- Dates: May 2026 – present
+
 Personal project, May 2026 to now, built during the gap after my layoff, alone and on my own money. In my base resume it sits under the career break. The data is a mid-sized US city's open transit feed. I don't name the city, because the project is about the pipeline, not about grading anyone's buses. The code is at github.com/example/nadiasaliba-transit (poller, dbt models, Airflow DAGs).
 
 ## The full story

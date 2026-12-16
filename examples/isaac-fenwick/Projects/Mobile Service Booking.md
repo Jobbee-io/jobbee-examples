@@ -2,6 +2,11 @@
 
 # Mobile service booking for an auto shop chain, from 7 steps to 4
 
+- Company: Orchard Row
+- Role: UX Designer
+- Project: Mobile service booking for Corbel Auto Care
+- Dates: Jul 2020 – Jan 2021
+
 Orchard Row, for the client Corbel Auto Care, July 2020 to January 2021; launched November 16, 2020. On my resume this is one bullet under the agency. It's my third portfolio case study, and the client approved it in 2021, including its name and the rates below. It's also the project that showed me the limits of agency work: I can tell you what happened in the first 8 weeks, and nothing after.
 
 ## What it was, and why

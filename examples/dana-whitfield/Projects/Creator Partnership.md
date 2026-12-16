@@ -2,7 +2,12 @@
 
 # Working with one creator: a six-month partnership for Ledgerline
 
-Verity Cloud, February to July 2024. A paid, disclosed partnership with one independent data-engineering educator who runs a YouTube channel and newsletter called *The Quiet Join* (about 150K subscribers). It isn't on my resume at all. It's here because it shows how I picked one partner over a broad paid program, and what it takes to make paid work feel honest to developers.
+- Company: Verity Cloud
+- Role: Principal PMM, Developer Products
+- Project: Creator partnership
+- Dates: Feb 2024 – Jul 2024
+
+Verity Cloud, February to July 2024. A paid, disclosed partnership with one independent data-engineering educator who runs a YouTube channel and newsletter called *The Quiet Join* (about 150K subscribers). In my base resume it's one line, and it isn't on my one-page resume at all. It's here because it shows how I picked one partner over a broad paid program, and what it takes to make paid work feel honest to developers.
 
 ## The full story
 

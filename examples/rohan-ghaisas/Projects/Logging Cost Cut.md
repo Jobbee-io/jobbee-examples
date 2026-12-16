@@ -2,6 +2,11 @@
 
 # Logging cost cut: $46K to $19K a month
 
+- Company: Larkspan Software
+- Role: Senior Site Reliability Engineer
+- Project: Logging cost cut
+- Dates: Mar 2025 – Aug 2025
+
 Larkspan Software, March to August 2025, with the bill measured through September. One bullet on my resume.
 
 ## The full story

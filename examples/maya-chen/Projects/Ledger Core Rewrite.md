@@ -2,6 +2,11 @@
 
 # Ledger core rewrite
 
+- Company: Bluepeak Systems
+- Role: Senior Backend Engineer, Payments Platform
+- Project: Ledger core rewrite
+- Dates: Mar 2023 – Mar 2024
+
 Bluepeak Systems, Payments Platform. March 2023 to March 2024. I was the tech lead: I wrote the design and the capacity model, built the core of the new write path, ran the parallel run and led the cutover. On my resume this is one bullet with three numbers: 3,000 → 11,000 TPS sustained, p99 write latency 180 ms → 60 ms, and a nine-week parallel run. This file is the overview. The two parts that would swamp it have their own files.
 
 Companion files: `Ledger Core Rewrite Parallel Run.md` (how we proved the new ledger matched the old one), `Ledger Core Rewrite Cutover.md` (the switch, what broke after it, and the decommission).

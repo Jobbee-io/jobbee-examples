@@ -2,6 +2,11 @@
 
 # On-call overhaul
 
+- Company: Bluepeak Systems
+- Role: Senior Backend Engineer, Payments Platform
+- Project: On-call overhaul
+- Dates: Feb 2024 – Aug 2024
+
 Bluepeak Systems, Payments Platform org, and org-wide by the end. February 2024 to August 2024. Not a code project: a project about how the org carried its pager, and I led it.
 
 ## The full story

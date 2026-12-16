@@ -2,6 +2,12 @@
 
 # Support answer retrieval: the help assistant in production
 
+- Company: Gablewright Software
+- Role: Machine Learning Engineer
+- Role: Senior Machine Learning Engineer, Applied AI
+- Project: Help assistant retrieval
+- Dates: Oct 2023 – Apr 2026
+
 Gablewright Software, Applied AI team. Built from October 2023, live for all customers in May 2024, improved through 2025. On my resume this is one bullet with the recall, deflection and support-volume numbers. This overview holds why we built it, what I owned, the timeline, the main decisions, how each number is defined, and what went wrong. Companion files: `Support Answer Retrieval Index Design.md` (what's in the index, chunking, metadata filters, hybrid search, the reranker and the decline rule) and `Support Answer Retrieval Launch And Holdout.md` (the pilot, the holdout test, the deflection definition and the number I had to correct). The evaluation harness that gates every change has its own file, `Evaluation Harness.md`.
 
 ## What it was, and why

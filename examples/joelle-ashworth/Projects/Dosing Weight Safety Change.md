@@ -2,6 +2,11 @@
 
 # Dosing weight: a medication-safety event and the process change after it
 
+- Company: Hollisbrook University Hospital
+- Role: Clinical Pharmacist Specialist, Cardiology
+- Project: Dosing weight safety change
+- Dates: 2022 – present
+
 Hollisbrook University Hospital, first on the cardiology units, then house-wide. The event was in late 2022; the changes went live in March 2023. On my resume this is one bullet. This file holds my part in the review, the process change, the first version that slowed treatment, and the numbers since. It holds nothing about the patient or the staff involved, and nothing from the review itself.
 
 ## The full story

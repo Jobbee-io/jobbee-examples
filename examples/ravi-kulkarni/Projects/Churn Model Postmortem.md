@@ -2,6 +2,11 @@
 
 # Churn model postmortem: the model that never shipped
 
+- Company: Halcyon Insurance
+- Role: Data Scientist II, Pricing & Experiments
+- Project: Churn model postmortem
+- Dates: 2020
+
 Halcyon Insurance, 2020, about 11 weeks of work. My policy-renewal churn model scored 0.84 AUC offline and was killed in final review for label leakage, two weeks before its pilot. I wrote the postmortem myself: the mechanism, where I should have caught it, and what I changed.
 
 ## The full story

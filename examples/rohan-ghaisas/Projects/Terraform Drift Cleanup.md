@@ -2,6 +2,11 @@
 
 # Terraform drift cleanup: six months behind one resume bullet
 
+- Company: Larkspan Software
+- Role: Senior Site Reliability Engineer
+- Project: Terraform drift cleanup
+- Dates: Jul 2023 – Dec 2023
+
 Larkspan Software, July to December 2023, at about 40% of my time. On my resume it's one short bullet and the least exciting line on the page. It's also the work everything after it depends on: the Kubernetes upgrade and the region failover both assume that what's in code is what's running.
 
 ## The full story

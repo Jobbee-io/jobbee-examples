@@ -2,6 +2,11 @@
 
 # Studio onboarding redesign: schedule first, payments last
 
+- Company: Rosterwell
+- Role: Product Designer
+- Project: Studio onboarding redesign
+- Dates: Mar 2022 – Oct 2022
+
 Rosterwell, Studio Growth team, March to October 2022. My first big project there, as a mid-level Product Designer, and the work I was promoted to Senior on in April 2023. The resume holds the headline: activation 31.4% → 39.8% in a 6-week A/B test. This file holds the definition, the research, the decisions, the number I don't claim, and what broke after launch. It's also the first case study in my portfolio.
 
 ## The problem

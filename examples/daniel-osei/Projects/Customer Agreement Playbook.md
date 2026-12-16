@@ -2,6 +2,11 @@
 
 # Customer agreement playbook
 
+- Company: Bramhall Sayre LLP
+- Role: Associate, Technology Transactions & M&A
+- Project: Customer-agreement playbook
+- Dates: Mar 2023 – Jul 2024
+
 Bramhall Sayre LLP, for a growth-stage B2B SaaS client (ARR in the $100M–$200M band, 2 in-house lawyers). Built March–July 2023, launched August 2023, version 2 in early 2024, handed over to the client in July 2024. On my resume this is one bullet with 2 numbers. It's my main commercial-counsel project, so this file holds the full version. The client isn't named. Positions are described by type, never by the client's actual figures.
 
 ## The starting point

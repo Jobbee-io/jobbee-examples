@@ -2,6 +2,11 @@
 
 # Demo environment rebuild
 
+- Company: Cairnwatch
+- Role: Solutions Engineer, Enterprise West
+- Project: demo environment
+- Dates: Jan 2023 – Jan 2024
+
 Cairnwatch, SE organization (34 SEs worldwide). Proposed in January 2023, in use by July 2023, handed to a rotating group of SEs in January 2024. On my resume it's one bullet: demos logged with an environment problem fell from 14% to 2%. It wasn't my job. I did it next to a full deal load.
 
 ## The full story

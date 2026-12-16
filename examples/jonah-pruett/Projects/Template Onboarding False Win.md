@@ -2,6 +2,11 @@
 
 # The template onboarding win that wasn't
 
+- Company: Slatebird
+- Role: Senior Growth Marketing Manager
+- Project: Template onboarding test
+- Dates: Oct 2024 – Mar 2025
+
 Slatebird, October 2024 – March 2025. On my resume this is one bullet under Slatebird and the first line under failures. I ran a test, read +7.5 points of activation, shipped it and announced it. Two months later I found that the treatment was creating part of its own result. The real effect was +0.8 points, not significant. This file holds the test, how the bug was found, the retraction, and what changed in how I run tests.
 
 ## The full story

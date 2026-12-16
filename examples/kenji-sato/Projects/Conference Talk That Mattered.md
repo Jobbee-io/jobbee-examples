@@ -2,6 +2,10 @@
 
 # The talk that mattered: ClusterCamp 2021, "Guardrails Without Gatekeepers"
 
+- Company: Meridian Grid
+- Project: Guardrails Without Gatekeepers
+- Dates: Jun 2021 – Oct 2021
+
 October 2021, while I was at Meridian Grid. Most conference talks produce a good week of traffic and nothing else. This one changed an install curve. On my resume it's one line with two numbers. This file holds how it was built, why I think it worked, and what I got wrong.
 
 ## The full story

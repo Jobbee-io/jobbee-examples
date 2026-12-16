@@ -31,6 +31,7 @@ Investment banker, 15 years, TMT and fintech. Analyst at a bulge-bracket-style p
 - Four years on the TMT execution desk: VP on 11 closed transactions, ~$5.2B aggregate announced value. Owned models, ran data rooms, managed diligence workstreams, and was the junior banker in every closing mechanic that had no second take.
 - **The Corrigan–Aldervane merger ($2.4B, 2018–2019):** led the financial-analysis workstream on the sell side through a second-request regulatory snag; ran the retention analysis and the conversations that came with it. The full workstream map, the regulatory month, and the retention drama: `Projects/Tmt Merger 2.4b.md` (with companion files on the valuation and fairness work and on the second request and closing).
 - **Led the fintech capital-raising practice's build-out below MD:** three mandates in the first private-fintech repricing cycle, including the Series D in `Projects/Fintech Series D Led.md`.
+- **Tollbrook Payments Series D.** Led the $180M sole-placement growth round for a payments-infrastructure company, August to December 2020. Full notes: `Projects/Fintech Series D Led.md`.
 - Staffing: sat on the TMT staffing desk for two years — which is where I learned exactly how staffing fails and why juniors don't trust it.
 - Co-trained two analyst classes (with the same co-trainer all four years; we still argue about the LBO curriculum).
 
@@ -40,6 +41,7 @@ Investment banker, 15 years, TMT and fintech. Analyst at a bulge-bracket-style p
 - Three years on the investing side: sourcing support, diligence, and two board-observer seats on enterprise-software positions.
 - The stint bankers don't usually list and should: it's where I learned what buyers actually underwrite — underwriting discipline, IC memos, and the difference between a banker's process narrative and an investor's thesis. I've been a materially better sell-side banker for it; I model like someone who might own the answer.
 - Modeled and defended two follow-on decisions; one worked, one I got wrong for the right reasons (concentration risk vs. follow-on economics — I'd make the same call with the same information). Full notes: `Projects/Ferrowell Follow On Decision.md`.
+- **Ferrowell follow-on decision.** The 2015 follow-on I sized at a third of pro rata, on a position already the fund's largest. Full notes: `Projects/Ferrowell Follow On Decision.md`.
 
 ### Marbury Cross — Analyst, TMT (2010 – 2013) → Associate, TMT (2013 promoted, departed mid-2013)
 

@@ -2,6 +2,11 @@
 
 # Integration management office for a £310m software acquisition
 
+- Company: Corriemoor Partners
+- Role: Senior Consultant
+- Project: Integration management office for a UK payroll software company's £310m acquisition of a competitor
+- Dates: Sep 2023 – Jul 2024
+
 Corriemoor Partners, for a UK payroll software company. September 2023 – July 2024, 10 months, as a Senior Consultant. On my resume this is one bullet. This file covers what the integration office did, what I owned, how the synergy numbers are defined, the payroll mistake I signed off, and the handover.
 
 ## What it was

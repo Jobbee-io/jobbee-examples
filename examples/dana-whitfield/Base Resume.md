@@ -23,8 +23,10 @@ Principal PMM for technical products — developer platforms, data infrastructur
 - Own the developer narrative for Verity's platform products within a big-tech marketing org: positioning, launch architecture, developer-facing content standards, and the developer slice of the corporate story.
 - **Ledgerline** (data-lakehouse product, 2023 launch): tier-1 corporate launch. $8.2M sourced-influenced pipeline in two quarters, 340 design partners registered pre-GA, and — the number I'm proudest of — 71% of launch-page visitors reaching the docs, which is what happens when the messaging doesn't oversell. The campaign behind those numbers, including what I cut: `Projects/Ledgerline Launch Campaign.md`.
 - **Rebuilt the developer-relations partnership inside the org** so advocacy, docs, and PMM share one narrative calendar; ended the era of three teams discovering the same launch three different ways. The advocacy partnership is what carried the trust program: `Projects/Developer Trust Turnaround.md`.
+- **Developer-trust turnaround** (Feb 2022 – Aug 2023): community sentiment on a 40-person practitioner panel went from −34 to +12 over 18 months. Full notes: `Projects/Developer Trust Turnaround.md`.
 - Ran the **messaging test program** for every tier-1 launch since 2023: drafts posted to technical communities under my own name, revised against what experts actually broke. Two launches shipped materially different positioning than originally drafted; I count both as the program working.
 - **The repositioning that failed** — attempted to move Verity's legacy workflow product into the modern platform story; the market refused. Postmortem, with the cost, in `Projects/Positioning Failure Postmortem.md`. I keep it on the first page of this resume on purpose.
+- **Creator partnership** (Feb – Jul 2024): a paid, disclosed six-month partnership with one independent data-engineering educator for Ledgerline, about 1,140 trial workspaces at about $42 each. Full notes: `Projects/Creator Partnership.md`.
 
 ### Halyard Tools (developer-tools pure-play) — Staff PMM, later Head of Product Marketing
 *Jun 2018 – Jan 2022 · SF → remote*
@@ -90,7 +92,7 @@ Working knowledge: API concepts (REST, webhooks, auth flows), SQL basics, YAML/J
 - `Projects/Win Loss Program.md` — the program that made PMM strategic at Halyard Tools.
 - `Projects/Ledgerline Launch Campaign.md` — the campaign behind the Ledgerline bullet: stages, definitions, what got cut.
 - `Projects/Flowramp Build Day Event.md` — the first developer event I ran end to end, including the six-day follow-up mistake.
-- `Projects/Creator Partnership.md` — six months with one data-engineering educator; not on the resume above at all, which is the point of keeping the file.
+- `Projects/Creator Partnership.md` — six months with one data-engineering educator; one line in the Base Resume above, not on the one-page resume at all, which is the point of keeping the file.
 
 ## How I work
 

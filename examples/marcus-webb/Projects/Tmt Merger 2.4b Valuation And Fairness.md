@@ -2,6 +2,11 @@
 
 # TMT merger valuation and fairness — Corrigan / Aldervane
 
+- Company: Marbury Cross
+- Role: Vice President, Technology M&A
+- Project: Corrigan–Aldervane merger
+- Dates: Apr 2018 – Jun 2019
+
 Companion to `Tmt Merger 2.4b.md`, which has the deal summary, timeline and retention work. This file is the financial-analysis lane I led: the models, the valuation ranges behind the fairness opinion, the ability-to-pay analysis, the synergy build and the fight over it, and the collar decision I'd handle differently.
 
 ## The full story

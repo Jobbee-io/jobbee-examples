@@ -2,6 +2,11 @@
 
 # Build system consolidation: the migration
 
+- Company: Grousemont Systems
+- Role: Senior Staff Engineer, Developer Productivity
+- Project: Build consolidation
+- Dates: Apr 2021 – Feb 2022
+
 Companion to `Build System Consolidation.md`. This file covers April 2021 to February 2022: how 650 repos moved to Bazel, the gates each batch passed, the transpiler, what broke, the eight-month standoff over Kelvin, and how the old systems were shut down.
 
 ## The full story

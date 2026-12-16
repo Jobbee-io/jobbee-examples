@@ -2,6 +2,11 @@
 
 # TMT merger — Corrigan Software / Aldervane Systems ($2.4B)
 
+- Company: Marbury Cross
+- Role: Vice President, Technology M&A
+- Project: Corrigan–Aldervane merger
+- Dates: Apr 2018 – Jun 2019
+
 Marbury Cross, 2018–2019, sell side. I was the VP who led the financial-analysis workstream on a $2.4B software merger, through a second request and a retention problem. This is the overview: the deal, the timeline, the workstream map, what I owned, and the retention work in full. Two angles are big enough for their own files. Companion files: `Tmt Merger 2.4b Valuation And Fairness.md` (the merger model, the synergy build and its defense, the fairness analyses, the collar decision) and `Tmt Merger 2.4b Regulatory And Closing.md` (the second request, the outside date, the financing, funds flow and the working-capital peg).
 
 ## The deal

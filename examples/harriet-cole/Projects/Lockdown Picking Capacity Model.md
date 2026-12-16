@@ -2,6 +2,11 @@
 
 # Online picking capacity during the first lockdown
 
+- Company: Corriemoor Partners
+- Role: Business Analyst
+- Project: Online capacity for a UK grocer during the first lockdown
+- Dates: Apr 2020 – Jun 2020
+
 Corriemoor Partners, for a UK grocer (a different client from my cost programme). April – June 2020, 10 weeks, as a Business Analyst. On my resume it's one bullet under my analyst years. It's a small project, but it was the first model I built that decided where real capacity went, week by week.
 
 ## The full story

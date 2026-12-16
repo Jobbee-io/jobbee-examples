@@ -2,6 +2,11 @@
 
 # Build system consolidation: the decision
 
+- Company: Grousemont Systems
+- Role: Senior Staff Engineer, Developer Productivity
+- Project: Build consolidation
+- Dates: Feb 2021 – Mar 2021
+
 Companion to `Build System Consolidation.md`. This file covers February and March 2021: how the division chose one build system, the options doc I wrote, the scoring, and the two escalation rounds it took to make the choice stick. Wanting one build system was easy. Getting 800 engineers to accept a specific one was the real work, so I made the decision process the deliverable.
 
 ## The full story

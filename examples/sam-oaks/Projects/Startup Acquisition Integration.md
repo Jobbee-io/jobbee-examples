@@ -2,6 +2,11 @@
 
 # Startup acquisition integration: the engineering side
 
+- Company: Grousemont Systems
+- Role: Senior Staff Engineer, Developer Productivity
+- Project: Acquisition integration, engineering side
+- Dates: Feb 2020 – Mar 2021
+
 Grousemont Systems, February 2020 to March 2021. I led the engineering side of integrating Cinderpeak Labs, where I had been Head of Platform (45 engineers, a developer-tools product), into Grousemont, an enterprise software company of about 4,000 engineers. Keep, rewrite or sunset decisions for 60+ services, and 39 of 45 acquired engineers still at Grousemont 12 months after close. I'm prouder of that retention number than of any technical artifact from the year.
 
 ## The full story

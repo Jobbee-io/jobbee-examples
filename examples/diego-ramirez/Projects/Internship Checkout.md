@@ -2,6 +2,11 @@
 
 # Checkout internship: the payment-error state machine
 
+- Company: Cartway
+- Role: Software Engineering Intern, Checkout
+- Project: payment-error state machine
+- Dates: Jun 2025 – Aug 2025
+
 Cartway, checkout team, June to August 2025 internship. About 1,400 checkouts a day hit a payment error and go through the code I wrote. I owned the state machine end to end. The team of 9 (my mentor Priya N., two other engineers, and the rest nearby) reviewed and shipped it with me.
 
 ## What I walked into

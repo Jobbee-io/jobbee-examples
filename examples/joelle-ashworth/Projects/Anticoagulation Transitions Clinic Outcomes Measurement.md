@@ -2,6 +2,11 @@
 
 # Anticoagulation Transitions Clinic: outcomes measurement
 
+- Company: Hollisbrook University Hospital
+- Role: Clinical Pharmacist Specialist, Cardiology
+- Project: Anticoagulation Transitions Clinic
+- Dates: Sep 2021 – present
+
 Companion to `Anticoagulation Transitions Clinic.md`, the overview.
 
 Every number is an aggregate from the clinic's quality reports. No patient-level data appears here, and none left the quality department.

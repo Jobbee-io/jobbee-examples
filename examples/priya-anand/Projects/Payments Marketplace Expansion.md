@@ -2,6 +2,12 @@
 
 # Payments marketplace expansion — three countries, two launches, one kill
 
+- Company: Cartway
+- Role: Senior Product Manager
+- Role: Lead PM, Seller Payments
+- Project: Three-country expansion
+- Dates: 2018 – 2020
+
 Cartway, 2018–2020. I led the seller-payments expansion into Canada, the UK and Germany. Canada and the UK launched and grew. Germany was killed at the pilot stage in Q3 2019, and the kill memo became the template the org used for two later sunset decisions.
 
 ## The full story

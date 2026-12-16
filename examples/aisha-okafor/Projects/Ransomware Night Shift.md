@@ -2,6 +2,11 @@
 
 # Ransomware on the night shift
 
+- Company: Lanternwatch Security
+- Role: SOC Analyst III
+- Project: Ransomware on the night shift
+- Dates: Feb 2022 – Feb 2022
+
 Lanternwatch Security, the night of February 16–17, 2022. I was the tier 3 night lead. On my resume it's one bullet. This file is the timeline, the decisions, and the suppression rule of mine that hid the early warning.
 
 ## The setup

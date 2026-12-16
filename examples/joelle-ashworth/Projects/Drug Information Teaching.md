@@ -2,6 +2,11 @@
 
 # Drug-information teaching for physicians and nurses
 
+- Company: Hollisbrook University Hospital
+- Role: Clinical Pharmacist Specialist, Cardiology
+- Project: Drug-information teaching
+- Dates: Sep 2022 – present
+
 Hollisbrook University Hospital, September 2022 to now. On my resume this is a single bullet: "72 drug-information teaching sessions for physicians and nurses since September 2022." The two larger talks it led to are listed separately under presentations. It's the project closest to the scientific-communication part of an MSL's job.
 
 ## The full story

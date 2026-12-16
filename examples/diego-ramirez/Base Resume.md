@@ -41,6 +41,7 @@ Marketplace payments platform; checkout team of 9. Hybrid, Austin.
 
 - **CS 3440 Distributed Systems (Fall 2025, Fall 2024):** led weekly lab sections of 30, graded design docs, ran office hours. Designed 4 of the lab exercises, including the failure-injection lab (kill-a-node mid-election) that students rated the most useful and most hated exercise of the course.
 - **CS 2310 Databases (Spring 2024, Fall 2023):** autograder duty. Rebuilt large parts of it — see `Projects/Grading Automation.md`, including the academic-integrity gap the rebuild exposed.
+- **Grading automation.** Full notes: `Projects/Grading Automation.md`.
 - **CS 1200 Intro to Programming (Spring 2023, Spring 2026):** lab grader, about 8 hours a week. My first TA job and my last.
 - ~400 students per semester across these courses; wrote ~9,000 pieces of feedback over 6 semesters. Grading under deadline pressure is where I learned to be fast *and* fair.
 

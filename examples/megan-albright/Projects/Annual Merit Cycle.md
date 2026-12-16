@@ -2,6 +2,11 @@
 
 # Annual merit cycle: the 2025 cycle, start to finish
 
+- Company: Orrinvale Health
+- Role: Total Rewards Partner
+- Project: Annual merit cycles
+- Dates: Nov 2024 – Apr 2025
+
 Orrinvale Health. Planning started in November 2024; increases took effect April 1, 2025. I've run the cycle 4 times (2023 through 2026). On my resume it's one bullet with 3 numbers. This file is the 2025 cycle in full: the budget negotiation, the matrix and how I costed it, the build, training, VP reviews, the 2 things that went wrong, and what changed for 2026. The last sections put the 4 cycles side by side and list what still isn't solved. All figures are aggregates; no individual's pay or rating appears here.
 
 ## What the cycle is

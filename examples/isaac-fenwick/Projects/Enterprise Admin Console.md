@@ -2,6 +2,11 @@
 
 # Enterprise admin console: change once, apply to many
 
+- Company: Rosterwell
+- Role: Senior Product Designer
+- Project: Enterprise admin console redesign
+- Dates: Feb 2024 – Jun 2025
+
 Rosterwell Enterprise team, February 2024 to June 2025. The resume gives 3 numbers: task times, task success, and how-do-I tickets. This is my main Staff-level case study and the second in my portfolio, so this file holds all of it, including the beta incident I designed my way into.
 
 ## What it was, and why

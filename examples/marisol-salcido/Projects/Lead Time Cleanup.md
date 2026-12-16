@@ -2,6 +2,12 @@
 
 # Lead time cleanup
 
+- Company: Mirrowood Electronics
+- Role: Buyer
+- Role: Senior Buyer
+- Project: Lead time cleanup
+- Dates: Nov 2017 – Feb 2018
+
 Mirrowood Electronics, November 2017 – February 2018, about 14 weeks alongside my normal buying. I was a buyer when it started and a senior buyer when it ended. On my resume it's one bullet: expedite fees and premium freight on my part numbers fell from $214K in 2017 to $78K in 2018. It's small, and it's the first time I fixed a cause instead of paying for a symptom.
 
 ## The full story

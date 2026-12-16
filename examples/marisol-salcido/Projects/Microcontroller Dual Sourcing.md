@@ -2,6 +2,11 @@
 
 # Dual-sourcing a microcontroller during the shortage
 
+- Company: Verdillo Power Systems
+- Role: Commodity Manager, Electronic Components
+- Project: Microcontroller dual-sourcing
+- Dates: Apr 2021 – Sep 2022
+
 Verdillo Power Systems, April 2021 – September 2022. I was the commodity manager for electronic components. On my resume this is one bullet with four numbers. This file holds the gap I had to cover, the options and their prices, the broker controls, the second-source agreement, the allocation rules, the timeline, who disagreed, how each number is defined, and the 7 weeks I lost at the start.
 
 ## The problem

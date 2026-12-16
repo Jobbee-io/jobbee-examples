@@ -2,6 +2,11 @@
 
 # Flowramp Build Day 2021: the first developer event I ran end to end
 
+- Company: Halyard Tools
+- Role: Head of Product Marketing
+- Project: Flowramp Build Day 2021
+- Dates: May 2021 – Oct 2021
+
 Halyard Tools, planned May to October 2021, held Thursday, October 14, 2021 in San Francisco and streamed live. Halyard had never run its own event; we sponsored other people's. I proposed it, owned the budget, and ran it from the first planning doc to the follow-up email. On my resume it's one line under Halyard Tools.
 
 ## The full story

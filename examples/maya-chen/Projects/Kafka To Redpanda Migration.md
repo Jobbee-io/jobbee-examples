@@ -2,6 +2,11 @@
 
 # Kafka → Redpanda migration
 
+- Company: Northwind Labs
+- Role: Senior Backend Engineer, Data Platform
+- Project: Kafka → Redpanda migration
+- Dates: Jan 2022 – Sep 2022
+
 Northwind Labs, data platform. January 2022 to September 2022. I planned it, drove the cutover and owned the follow-up. 96 topics, 12 consumer groups, peak 40K events per second, about 28 TB of event data a month.
 
 ## The full story

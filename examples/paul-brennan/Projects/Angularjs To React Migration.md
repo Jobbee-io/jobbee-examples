@@ -2,6 +2,11 @@
 
 # AngularJS to React, one screen at a time
 
+- Company: Crewloft
+- Role: Senior Frontend Engineer
+- Project: AngularJS → React migration
+- Dates: Aug 2016 – Mar 2019
+
 Crewloft, frontend team, August 2016 to March 2019. One bullet on my resume.
 
 ## What it was and why

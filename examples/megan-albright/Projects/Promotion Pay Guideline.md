@@ -2,6 +2,12 @@
 
 # Promotion pay guideline
 
+- Company: Orrinvale Health
+- Role: Compensation Partner
+- Role: Total Rewards Partner
+- Project: Promotion pay guideline
+- Dates: Feb 2024 – present
+
 Orrinvale Health, written February to April 2024, in effect since May 1, 2024. One bullet on my resume. It came out of the pay equity audit (`Pay Equity Audit.md`): short work with a long tail, because every promotion since has gone through it. All figures are aggregates.
 
 ## Why

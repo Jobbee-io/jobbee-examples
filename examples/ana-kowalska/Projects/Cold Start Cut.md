@@ -2,6 +2,11 @@
 
 # Cutting cold start in half
 
+- Company: Migiem
+- Role: Senior Android Engineer
+- Project: Cut cold start
+- Dates: Jul 2024 – Oct 2024
+
 Migiem, customer app, July to October 2024. One bullet on my resume.
 
 ## The full story

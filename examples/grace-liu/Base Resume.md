@@ -44,11 +44,13 @@ The gap to the region isn't all skill. AEs bring their best deals to the SE they
 - Built the region's RFP and technical questionnaire program in 2024: median SE hours per RFP 35 to 13, turnaround 11 to 5 business days, and a go/no-go triage that now declines about a quarter of what comes in. Full notes: `Projects/Rfp Response Program.md`.
 - Run the region's monthly POC review, where SEs walk through success criteria before they go to a prospect. Onboarding buddy for 2 new SEs in 2025.
 - Offered the Enterprise West SE manager seat in 2025 and turned it down.
+- Sandvane Telematics (2024): lost a $1.3M forecast deal on technical fit after a 5-week POC. Full notes: `Projects/Sandvane Technical Loss Postmortem.md`.
 
 ### Cairnwatch — Solutions Engineer, Enterprise West
 *Oct 2021 – Feb 2024 · San Diego*
 
 - Moved from the ingest engineering team to presales in October 2021, on a written ramp plan with a 6-month return path I didn't use. Starting OTE $210K ($147K base, $63K variable). First solo technical win in March 2022. Full notes: `Projects/Engineering To Presales Move.md`.
+- **From backend engineer to solutions engineer.** The move from ingest engineering to presales in October 2021, the three terms I asked for, and my first year in the seat. Full notes: `Projects/Engineering To Presales Move.md`.
 - Rebuilt the SE org's demo environment in 2023: a fictional grocery-delivery app of 22 services with 9 scripted failure scenarios, one copy per SE. Demos logged with an environment problem fell from 14% to 2%. Full notes: `Projects/Demo Environment Rebuild.md`.
 - 2023: 16 wins on 29 decided deals. Promoted to Senior SE in March 2024 on a written case built from this record.
 

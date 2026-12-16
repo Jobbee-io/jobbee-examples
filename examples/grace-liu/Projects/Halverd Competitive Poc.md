@@ -2,6 +2,11 @@
 
 # Halverd Payments: the competitive POC that won the deal
 
+- Company: Cairnwatch
+- Role: Senior Solutions Engineer, Enterprise West
+- Project: Halverd Payments
+- Dates: Feb 2025 – May 2025
+
 Cairnwatch, Enterprise West. Discovery in February 2025, POC from March 3 to April 11, contract signed on May 22, 2025. On my resume this is one bullet: 5 of 5 criteria, 184 of 200 alert rules migrated by tooling, $820K first-year ARR. It's the POC I'd walk an interviewer through first, so this file has all of it: discovery, the options for running the POC, the architecture, the week-by-week timeline, the converter, how each number is measured, what I broke, and what is still open.
 
 ## Halverd, and why they were buying

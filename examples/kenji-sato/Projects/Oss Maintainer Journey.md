@@ -2,6 +2,11 @@
 
 # The Tessergate maintainer journey: first commit to 1.0 and past it
 
+- Company: Open source
+- Role: Creator and lead maintainer
+- Project: Tessergate
+- Dates: Jan 2019 – present
+
 Personal project, January 2019 to now. Tessergate validates and pins namespace-level Kubernetes resource guardrails as code. 4.1K stars, 41 releases, 37 contributors, MIT. My resume gives it a section of facts. This file holds the rest: why it's built the way it is and the alternatives I turned down, the timeline, how the project is governed, what each number means, what broke, the contributor conflict, and what I still haven't solved.
 
 ## The origin

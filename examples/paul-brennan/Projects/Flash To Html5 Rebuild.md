@@ -2,6 +2,12 @@
 
 # Flash to HTML5: rebuilding a classroom interactive for the iPad
 
+- Company: Brightkettle Studio
+- Role: Web Developer
+- Role: Senior Interactive Developer
+- Project: Flash to HTML5 rebuild
+- Dates: Feb 2011 – Jun 2011
+
 Brightkettle Studio, for the Larchmere Science Center, a regional science museum, February to June 2011. One line in my resume's Earlier section, which is all it deserves there. The file stays because three habits I still use started here: test on the weakest device, keep content out of the code that runs it, and treat accessibility as a requirement that comes from real people.
 
 ## The full story

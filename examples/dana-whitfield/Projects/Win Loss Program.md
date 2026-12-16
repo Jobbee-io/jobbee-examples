@@ -2,6 +2,12 @@
 
 # The win/loss program that changed roadmap decisions
 
+- Company: Halyard Tools
+- Role: Staff PMM
+- Role: Head of Product Marketing
+- Project: win/loss
+- Dates: Sep 2019 – Jan 2022
+
 Halyard Tools, September 2019 to January 2022. I built Halyard's win/loss program from zero: no budget line at the start, no tool, a spreadsheet and an interview guide. In its first two years it produced 94 interviews (58 losses, 36 wins). It changed two roadmap decisions and retired one pricing model. This file holds the program design, the three decisions, and the mistakes.
 
 ## The full story

@@ -2,6 +2,11 @@
 
 # Q3 2025 forecast miss
 
+- Company: Quillfield Pet Foods
+- Role: Senior FP&A Analyst
+- Project: Q3 2025 forecast miss
+- Dates: Jul 2025 – Oct 2025
+
 Quillfield Pet Foods, July – October 2025. On my resume this is one bullet and the first entry under failures. This is the full account: the number, what I had in front of me when I made it, and what I changed.
 
 ## The full story

@@ -2,6 +2,11 @@
 
 # Fintech Series D — Tollbrook Payments, $180M sole-placement round
 
+- Company: Marbury Cross
+- Role: Vice President, Technology M&A
+- Project: Tollbrook Payments Series D
+- Dates: Aug 2020 – Dec 2020
+
 Marbury Cross, August to December 2020. I led this round below MD: positioning, investor outreach, and the term-sheet fight that defined the deal. A $180M growth round for a payments-infrastructure company, placed with a single growth fund at the company's insistence. That insistence is why the term-sheet fight happened, and it's the most instructive negotiation I've run.
 
 ## The company and the market moment

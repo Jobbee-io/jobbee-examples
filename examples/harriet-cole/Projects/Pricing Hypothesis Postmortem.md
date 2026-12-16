@@ -2,6 +2,11 @@
 
 # The pricing engagement I got wrong
 
+- Company: Corriemoor Partners
+- Role: Senior Consultant
+- Project: Pricing and packaging for a UK booking-software company
+- Dates: Mar 2025 – May 2025
+
 Corriemoor Partners, for a UK booking-software company. March – May 2025, plus an unbilled follow-up in February 2026. My first engagement as day-to-day lead. On my resume it's one bullet and the first entry under failures.
 
 ## What it was

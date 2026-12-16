@@ -2,6 +2,10 @@
 
 # A scheduling app for my family's landscaping business
 
+- Company: Personal project
+- Project: Scheduling app for my family's landscaping business
+- Dates: 2023 – present
+
 Personal project: nobody assigned it, graded it or paid me for it. Built over winter break 2023–24, in use since the March 2024 season. The users are my dad, my uncle (who runs the second crew) and my mom, who does the invoicing. It isn't on my one-page resume, but it's the only thing I've built where I chose the problem, the users weren't classmates or coworkers, and I've kept it running for three seasons.
 
 ## The full story

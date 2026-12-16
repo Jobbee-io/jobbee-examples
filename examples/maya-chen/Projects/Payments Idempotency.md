@@ -2,6 +2,12 @@
 
 # Payments idempotency rebuild
 
+- Company: Cartway
+- Role: Backend Engineer
+- Role: Senior Backend Engineer, Payments
+- Project: Double-charge incident and idempotency rebuild
+- Dates: May 2019 – Dec 2019
+
 Cartway, marketplace payments. May 2019 to December 2019. I owned the capture path before the incident, wrote the root-cause analysis after it, and led the six-month rebuild.
 
 ## The incident

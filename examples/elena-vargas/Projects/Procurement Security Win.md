@@ -2,6 +2,12 @@
 
 # The deal that died in security review — and the process it built
 
+- Company: Fennec Systems
+- Role: Enterprise AE
+- Role: Principal AE
+- Project: Rivermont Health
+- Dates: Aug 2021 – Jun 2023
+
 Rivermont Health, Fennec Systems, August 2021 to June 2023. $420K ACV, 3-year term, closed June 2023. It also died in security review in August 2022 and took ten months to come back. The campaign that brought it back became the security pre-emption checklist I've run on every deal since.
 
 ## The deal, and the death

@@ -2,6 +2,11 @@
 
 # Checkout performance: Core Web Vitals on real phones
 
+- Company: Shelfwright
+- Role: Senior Frontend Engineer
+- Project: Checkout performance
+- Dates: Apr 2023 – Mar 2024
+
 Shelfwright, Web Platform team working with the Checkout team, April 2023 to March 2024. One bullet on my resume.
 
 ## The full story

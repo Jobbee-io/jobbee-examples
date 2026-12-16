@@ -2,6 +2,11 @@
 
 # Redshift to an Iceberg lakehouse
 
+- Company: Pennacott Home
+- Role: Senior Data Engineer, Data Platform
+- Project: Redshift to an Iceberg lakehouse
+- Dates: Oct 2022 – Sep 2024
+
 Pennacott Home, data platform team. Design from October 2022, migration from January 2023, Redshift switched off on September 30, 2024. On my resume this is one bullet with the spend and the queue-wait numbers. This file holds the rest: the options and the cost model, who disagreed, the architecture and table standards, how we proved each wave before cutting over, the timeline, what each number means, the two mistakes that cost us 7 weeks and a bad morning for finance, and what was still open when I left.
 
 ## Why we moved

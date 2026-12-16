@@ -2,6 +2,12 @@
 
 # Support answer retrieval: index and retrieval design
 
+- Company: Gablewright Software
+- Role: Machine Learning Engineer
+- Role: Senior Machine Learning Engineer, Applied AI
+- Project: Help assistant retrieval
+- Dates: Oct 2023 – Oct 2025
+
 Companion file to `Support Answer Retrieval.md`, the overview. This one covers the retrieval side I owned: what goes into the index, how articles are chunked and tagged, how a question becomes the chunks the model sees, the decline rule, how the index stays fresh, and what broke.
 
 ## The full story

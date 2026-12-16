@@ -2,6 +2,11 @@
 
 # The wrong blog post: advocacy failure and recovery
 
+- Company: Orcadia Cloud
+- Role: Senior Developer Advocate
+- Project: 1.0 announcement post
+- Dates: Mar 2023 – Mar 2023
+
 Orcadia Cloud, March 2023. I wrote the 1.0 announcement post for Orcadia's new collection agent. It got about 4,100 views and sat on the front page of a practitioner news aggregator for most of a day. It was wrong about the one behavior readers most needed it to be right about, and the community found the error in nine hours. How an advocate handles being wrong in public is central to the job, so here is the full account.
 
 ## The error

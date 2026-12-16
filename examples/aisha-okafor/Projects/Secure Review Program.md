@@ -2,6 +2,12 @@
 
 # Secure design and code review program
 
+- Company: Tillgrove
+- Role: Security Engineer I
+- Role: Security Engineer II
+- Project: Secure design and code review program
+- Dates: Feb 2024 – present
+
 Tillgrove, February 2024 to now. On my resume this is one bullet with a lot of numbers in it, plus a second bullet for the authorization middleware that grew out of it. This file holds the options I weighed before starting, how each part of the program works, the first version that made me the bottleneck, the pentest finding in a place my process didn't look, the middleware we built because of it, and what still isn't solved.
 
 ## Why it existed

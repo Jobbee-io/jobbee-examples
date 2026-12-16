@@ -2,6 +2,11 @@
 
 # The Ledgerline launch campaign: one resume bullet, nine months of work
 
+- Company: Verity Cloud
+- Role: Principal PMM, Developer Products
+- Project: Ledgerline
+- Dates: Jan 2023 – Sep 2023
+
 Verity Cloud, January to September 2023. On my resume this is one bullet: "$8.2M influenced pipeline in two quarters, 340 design partners pre-GA, 71% of launch-page visitors reaching the docs." This file holds what's behind it: the plan, the people, the definitions behind each number, and what didn't work.
 
 ## The full story

@@ -2,6 +2,13 @@
 
 # From backend engineer to ML engineer: the internal transfer
 
+- Company: Gablewright Software
+- Role: Senior Software Engineer
+- Role: Machine Learning Engineer
+- Role: Senior Machine Learning Engineer, Applied AI
+- Project: Backend to ML transfer
+- Dates: Mar 2023 – Oct 2024
+
 Gablewright Software, March 2023 to October 2024: from asking for 20% of my time on the new Applied AI team to being re-leveled as a Senior ML Engineer. On my resume it's a title change and one line under my backend role. The question behind it in interviews is whether my ML experience is real or only my title changed. This file is the answer.
 
 ## Where I started

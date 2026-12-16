@@ -2,7 +2,12 @@
 
 # The fine-tuned model that lost, and why I stopped it
 
-Gablewright Software, Applied AI team. June to August 2025, 11 weeks. This project is not in my resume's Experience section; it's one line in my failures index. It's my answer to "have you fine-tuned a model?": yes, once, and it lost. This file holds the bar I set before starting, the setup, the eval results, the decision to stop, and what I got wrong along the way.
+- Company: Gablewright Software
+- Role: Senior Machine Learning Engineer, Applied AI
+- Project: Fine-tuning experiment
+- Dates: Jun 2025 – Aug 2025
+
+Gablewright Software, Applied AI team. June to August 2025, 11 weeks. In my Base Resume it's one line under Gablewright and one in my failures index, and it isn't on my one-page resume at all. It's my answer to "have you fine-tuned a model?": yes, once, and it lost. This file holds the bar I set before starting, the setup, the eval results, the decision to stop, and what I got wrong along the way.
 
 ## Why we tried it
 

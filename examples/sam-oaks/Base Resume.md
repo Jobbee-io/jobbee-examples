@@ -25,6 +25,7 @@ Mid-size infrastructure software company, ~300 engineers. Hired to build the pla
 - **Infra cost program (2023–2024).** $6.1M → $4.3M annual infra spend (−29%) across compute, storage, and CI, with the latency cost of each cut measured and *accepted in writing* by the service owners. Included the politics: three VPs, one CTO mandate, and the two cuts I argued for and lost. Full notes: `Projects/Dev Platform Cost Cuts.md`.
 - **Dev platform build-out (2022–2025).** Golden-path service templates (new service to first production deploy: 3 weeks → 2 days), self-serve environment provisioning, and the internal developer portal now covering 87% of services. Adopted by 41 of the company's 46 teams without a mandate — the template's default being right did the persuasion.
 - **Team topology work (2024–2025).** Re-cut 3 platform teams around user segments (service teams, pipeline users, cost/ops) after measuring where requests actually came from; platform NPS −12 → +31. Led 12 engineers through it without a single regretted attrition.
+- **Release queue service (2025).** A small Go service that replaced the deploy lock file in object storage, with leases, a hotfix lane and deduplication; production wait p90 went from 34 minutes to 6. Full notes: `Projects/Release Queue Service.md`.
 - Still hands-on: wrote the release-tooling queue service (Go) that now handles ~2,400 deploys/week; most recent PR this month. Full notes: `Projects/Release Queue Service.md`.
 
 ### Grousemont Systems — Senior Staff Engineer, Developer Productivity (Feb 2020 – Mar 2022)

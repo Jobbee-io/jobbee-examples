@@ -2,6 +2,11 @@
 
 # Privacy program and DPA rollout
 
+- Company: Bramhall Sayre LLP
+- Role: Associate, Technology Transactions & M&A
+- Project: Privacy program and DPA rollout
+- Dates: Jan 2024 – Oct 2024
+
 Bramhall Sayre LLP, for a B2B workforce-software client: scheduling and time-tracking software, about 1,100 business customers, about 28% of them in the EU and UK. January–October 2024, with a handover to the client in November. My resume has one bullet on this. It's the closest thing in my record to the privacy side of a product counsel job, so this file holds the full version, including the mistake that cost a subprocessor launch. The client isn't named.
 
 ## Why it started

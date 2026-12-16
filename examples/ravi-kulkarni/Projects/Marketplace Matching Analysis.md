@@ -2,6 +2,11 @@
 
 # Marketplace matching analysis: the analysis that changed the weights
 
+- Company: Brightlane Commerce
+- Role: Senior Data Scientist, Experimentation
+- Project: Marketplace matching analysis
+- Dates: Mar 2023 – Sep 2023
+
 Brightlane Commerce, March to September 2023. An observational analysis of buyer-seller matching led to new matching weights, and the A/B test that followed measured **+6.2% in seller response rate to first contact**. On my resume it's one bullet. This file holds why an observational analysis earned a product change, what it found, how I handled confounding, and the test that confirmed it.
 
 ## The full story

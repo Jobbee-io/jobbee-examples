@@ -2,6 +2,11 @@
 
 # Accessibility remediation: 318 issues and a fixed date
 
+- Company: Shelfwright
+- Role: Senior Frontend Engineer
+- Project: Accessibility remediation
+- Dates: Oct 2024 – Jun 2025
+
 Shelfwright, Web Platform team. October 2024 to June 2025, with a re-audit in August 2025. I led it as an IC across 6 product teams, an external audit firm and a legal date that didn't move. On my resume it's one bullet.
 
 ## Why there was a deadline
