@@ -45,6 +45,7 @@ Each folder under `examples/` is one complete example workspace. Pick the person
 | [`paul-brennan`](examples/paul-brennan/) | Senior Frontend Engineer (design systems / accessibility / performance) | Senior → Staff, 22 YOE | **Long career** — recent years in full detail, 2004–2012 summarized on purpose, and a clarification on which years-of-experience number to lead with |
 | [`ana-kowalska`](examples/ana-kowalska/) | Senior Android Engineer (Warsaw) | Senior → Staff, 8 YOE | **App-store metrics as outcomes** — crash-free users, ANR rate, cold start and store rating with sources and windows; EU pay floors by contract type (employment vs B2B) and a 3-month Polish notice |
 | [`grace-liu`](examples/grace-liu/) | Senior Solutions Engineer (observability) | Senior → Principal SE, 10 YOE | **Engineer → presales** — the move written as a project, SE pay read as expected cash (OTE, split, payout pool) not AE pay, a presales record with definitions and one technical loss Also **company, role and several-projects files at one employer**. |
+| [`elias-torvund`](examples/elias-torvund/) | Founder → Staff Engineer or Engineering Manager (logistics IoT) | Staff / Engineering Manager, 12 YOE | **Founder going back to a job** — a startup whose name he keeps private, written as *Stealth venture A* in every file (its Base Resume adds what it did in brackets); two founder roles as two Base Resume entries; the shutdown written up like any other project |
 
 > The folders are fictional personas, assembled for these examples. Names, employers, numbers, and projects are invented; any resemblance to real people or companies is coincidental. Don't copy the specifics — copy the shape: what kind of fact goes in which file.
 
@@ -99,6 +100,8 @@ Your job is usually where most of your projects are. Find the closest kind of wo
 | Building the evaluation system that gates a model or feature | [lena-hoffmann · Evaluation Harness](examples/lena-hoffmann/Projects/Evaluation%20Harness.md) |
 | Cleanup work that everything else depends on | [rohan-ghaisas · Terraform Drift Cleanup](examples/rohan-ghaisas/Projects/Terraform%20Drift%20Cleanup.md) |
 | Old work that still shows how you work today | [paul-brennan · Flash To Html5 Rebuild](examples/paul-brennan/Projects/Flash%20To%20Html5%20Rebuild.md) |
+| A startup you founded, as a whole — including one you'd rather not name | [elias-torvund · Stealth Venture A Company Overview](examples/elias-torvund/Projects/Stealth%20Venture%20A%20Company%20Overview.md) |
+| Shutting down a company you founded | [elias-torvund · Company Shutdown](examples/elias-torvund/Projects/Company%20Shutdown.md) |
 | Handing over your work when you leave, including after a layoff | [nadia-saliba · Three Week Handover](examples/nadia-saliba/Projects/Three%20Week%20Handover.md) |
 | A project you built during a career gap | [nadia-saliba · Open Transit Feed Pipeline](examples/nadia-saliba/Projects/Open%20Transit%20Feed%20Pipeline.md) |
 | A cycle you run every year, like a budget, an annual plan or a merit cycle | [rebecca-thornbury · Annual Operating Plan Cycle](examples/rebecca-thornbury/Projects/Annual%20Operating%20Plan%20Cycle.md) · [megan-albright · Annual Merit Cycle](examples/megan-albright/Projects/Annual%20Merit%20Cycle.md) |
